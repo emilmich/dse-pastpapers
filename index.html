@@ -1,0 +1,1551 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta name="theme-color" content="#90ee90" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="指定篇章試題庫" />
+  <title>中國語文卷一指定閱讀篇章歷年試題查閱（二零一八至二零二六年）</title>
+  <script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=Ug4k8TP53TdmpSXFJmKO4Iw3O1puodwamKPLCa86Lh8gjnWMxRPiK9LZRm6pBAmfO3f5-iZVAe1SAvN1CbBIy88JfFX66VYygOAU88Hj4cIn8Vjgbd0BukSeBXGZTynBIa77kzXqu3ENiAOOc73uIib6laA-UWdrBUo32HEJax0_rPNDfjjBdVf_9IBUpuHRNfLY--Hr047HEagUfQHvTc1GJArPmKYoQ5eN6_00m9939JOJ7GrcoXiTvYu2Jb-kmVm9_UKYLBpLG6UplHrtrQH2YhIQKiUL3zcApcMopxeC3ILvXMXmSMubjJABRnPLERvwByyahxjNXxQeFv4lp0cADIlcuGCoBoOoKD8E0WFJbACHlgwsnYVN0al3iLe_ib3koc2GP-VJjMdKrjNqOSkdmhn4oVq2Fc0kxqjKw0rvtPXlvTTs-Eg4DoKd1cF6N5ypGKsViJK_O5UE9E9_kGkWSym3HdEKIkTMhDQ3CEAJzY3OriujwjlorvC2Zr48kezZpBFsgR6WJAwciSJ0pwzyveopUBvB73fdZCJ9ank" charset="UTF-8"></script><style>
+    :root {
+      --bg-main: #f5fffa;
+      --accent: #90ee90;
+      --accent-soft: #e2fae6;
+      --accent-mid: #63c978;
+      --accent-dark: #1f5c3a;
+      --text-main: #1d2b24;
+      --text-muted: #4b6156;
+      --card-bg: #ffffff;
+      --border-soft: #c7e8cf;
+      --shadow-soft: 0 4px 14px rgba(31, 92, 58, 0.08);
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-pill: 999px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Heiti TC", sans-serif;
+      font-size: 17px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      background: linear-gradient(135deg, #d8fbd9 0%, #90ee90 100%);
+      border-bottom: 2px solid var(--border-soft);
+      padding: 20px 16px 16px;
+      text-align: center;
+    }
+
+    .header-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    header h1 {
+      margin: 0 0 6px;
+      font-size: 1.45rem;
+      color: var(--accent-dark);
+      letter-spacing: 0.5px;
+    }
+
+    header p {
+      margin: 0;
+      font-size: 0.95rem;
+      color: #244d36;
+    }
+
+    .nav-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin: 16px auto 0;
+      max-width: 1080px;
+      padding: 0 12px;
+      flex-wrap: wrap;
+    }
+
+    .tab-btn {
+      background-color: var(--card-bg);
+      color: var(--accent-dark);
+      border: 2px solid var(--border-soft);
+      border-radius: var(--radius-pill);
+      padding: 10px 20px;
+      font-size: 17px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .tab-btn:hover {
+      background-color: var(--accent-soft);
+    }
+
+    .tab-btn.active {
+      background-color: var(--accent-dark);
+      color: #ffffff;
+      border-color: var(--accent-dark);
+    }
+
+    .badge-count {
+      background-color: var(--accent);
+      color: var(--accent-dark);
+      border-radius: var(--radius-pill);
+      padding: 1px 9px;
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+
+    .tab-btn.active .badge-count {
+      background-color: #ffffff;
+      color: var(--accent-dark);
+    }
+
+    main {
+      max-width: 1080px;
+      margin: 18px auto 60px;
+      padding: 0 14px;
+    }
+
+    .panel {
+      display: none;
+    }
+
+    .panel.active {
+      display: block;
+    }
+
+    .card {
+      background-color: var(--card-bg);
+      border: 1.5px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-soft);
+      padding: 18px;
+      margin-bottom: 16px;
+    }
+
+    /* Filter Bar */
+    .filter-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .filter-group {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .filter-group label {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--accent-dark);
+    }
+
+    select, input[type="text"] {
+      width: 100%;
+      padding: 10px 12px;
+      font-size: 17px;
+      font-family: inherit;
+      color: var(--text-main);
+      background-color: var(--bg-main);
+      border: 1.5px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      outline: none;
+    }
+
+    select:focus, input[type="text"]:focus {
+      border-color: var(--accent-dark);
+      background-color: #ffffff;
+    }
+
+    .toolbar-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border-soft);
+    }
+
+    .stats-text {
+      font-weight: 700;
+      color: var(--accent-dark);
+      font-size: 0.98rem;
+    }
+
+    .toolbar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .mode-toggle {
+      display: inline-flex;
+      background-color: var(--accent-soft);
+      border: 1.5px solid var(--border-soft);
+      border-radius: var(--radius-pill);
+      padding: 3px;
+    }
+
+    .mode-btn {
+      border: none;
+      background: transparent;
+      color: var(--accent-dark);
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: var(--radius-pill);
+      cursor: pointer;
+    }
+
+    .mode-btn.active {
+      background-color: var(--accent-dark);
+      color: #ffffff;
+    }
+
+    .btn-secondary {
+      background-color: var(--bg-main);
+      color: var(--accent-dark);
+      border: 1.5px solid var(--accent-mid);
+      border-radius: var(--radius-pill);
+      padding: 7px 16px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--accent-soft);
+    }
+
+    /* Question Cards */
+    .q-card {
+      background-color: var(--card-bg);
+      border: 1.5px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-soft);
+      padding: 18px 20px;
+      margin-bottom: 18px;
+    }
+
+    .q-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1.5px solid #e1f3e6;
+    }
+
+    .q-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 3px 11px;
+      border-radius: var(--radius-pill);
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+
+    .tag-qnum {
+      background-color: var(--accent-dark);
+      color: #ffffff;
+      font-size: 0.96rem;
+      padding: 4px 13px;
+      letter-spacing: 0.5px;
+    }
+
+    .tag-year {
+      background-color: #2d6f49;
+      color: #ffffff;
+    }
+
+    .tag-passage {
+      background-color: var(--accent);
+      color: var(--accent-dark);
+    }
+
+    .tag-type {
+      background-color: var(--accent-soft);
+      color: #24573b;
+      border: 1px solid var(--border-soft);
+    }
+
+    .tag-score {
+      background-color: #fff6d6;
+      color: #6b4e00;
+      border: 1px solid #f0dc99;
+    }
+
+    .fav-btn {
+      background-color: var(--bg-main);
+      color: var(--accent-dark);
+      border: 1.5px solid var(--border-soft);
+      border-radius: var(--radius-pill);
+      padding: 5px 14px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .fav-btn.saved {
+      background-color: #fff2b2;
+      border-color: #d9a700;
+      color: #6e5200;
+    }
+
+    .q-content {
+      white-space: pre-wrap;
+      word-break: break-word;
+      margin: 0 0 14px;
+      font-size: 17px;
+      color: var(--text-main);
+    }
+
+    .exam-stem {
+      margin: 0 0 12px;
+      font-size: 17px;
+      color: var(--text-main);
+      font-weight: 700;
+    }
+
+    .shared-quote {
+      background-color: var(--bg-main);
+      border: 1.5px solid var(--border-soft);
+      border-left: 5px solid var(--accent-dark);
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+      margin: 0 0 14px;
+      white-space: pre-wrap;
+      font-size: 17px;
+      color: #163322;
+    }
+
+    /* Sub-question blocks (both Q1 vocab and general multi-part) */
+    .subq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin: 0 0 10px;
+    }
+
+    .subq-item {
+      background-color: #fbfffc;
+      border: 1.5px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+    }
+
+    .subq-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+      padding-bottom: 6px;
+      border-bottom: 1px dashed #d5eedb;
+    }
+
+    .subq-num-badge {
+      display: inline-block;
+      background-color: var(--accent-dark);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.94rem;
+      padding: 2px 10px;
+      border-radius: 8px;
+      letter-spacing: 0.4px;
+    }
+
+    .subq-meta {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      background-color: var(--accent-soft);
+      padding: 2px 10px;
+      border-radius: var(--radius-pill);
+    }
+
+    .subq-score {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: #6b4e00;
+      background-color: #fff6d6;
+      border: 1px solid #f0dc99;
+      padding: 1px 9px;
+      border-radius: var(--radius-pill);
+    }
+
+    .subq-body {
+      white-space: pre-wrap;
+      word-break: break-word;
+      margin: 0 0 10px;
+      font-size: 17px;
+      color: var(--text-main);
+    }
+
+    .vocab-sentence {
+      font-size: 17px;
+      color: var(--text-main);
+      margin: 0 0 8px;
+    }
+
+    .vocab-bold-char {
+      font-weight: 900;
+      color: #0e3d24;
+      background-color: var(--accent);
+      padding: 0 5px;
+      border-radius: 5px;
+      margin: 0 1px;
+    }
+
+    .vocab-answer-line {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+      font-size: 16.5px;
+      color: var(--accent-dark);
+    }
+
+    .vocab-target-pill {
+      display: inline-block;
+      background-color: var(--accent-dark);
+      color: #ffffff;
+      font-weight: 700;
+      padding: 1px 10px;
+      border-radius: 6px;
+    }
+
+    .vocab-blank-line {
+      color: #5b7867;
+      letter-spacing: 1px;
+    }
+
+
+    .subq-item.match-highlight {
+      border-color: var(--accent-dark);
+      box-shadow: 0 0 0 2px rgba(31, 92, 58, 0.14);
+      background-color: #f2fff5;
+    }
+
+    .subq-match-badge {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #ffffff;
+      background-color: #2d8653;
+      padding: 1px 9px;
+      border-radius: var(--radius-pill);
+    }
+
+    .vocab-bold-char {
+      font-weight: 900;
+      color: #0b351e;
+      background-color: #90ee90;
+      border-bottom: 2.5px solid #1f5c3a;
+      padding: 0 5px;
+      border-radius: 5px;
+      margin: 0 2px;
+    }
+
+    .vocab-summary-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin: 0 0 12px;
+      padding: 8px 12px;
+      background-color: var(--accent-soft);
+      border-radius: var(--radius-md);
+      font-size: 0.94rem;
+      color: var(--accent-dark);
+    }
+
+    .vocab-summary-chip {
+      display: inline-block;
+      background-color: #ffffff;
+      border: 1.5px solid var(--accent-mid);
+      color: var(--accent-dark);
+      font-weight: 700;
+      padding: 1px 9px;
+      border-radius: var(--radius-pill);
+      font-size: 0.9rem;
+    }
+
+
+
+    /* Year Color Coding (2018-2026) */
+    .year-2018 { --yr-accent: #2b5c8f; --yr-soft: #eaf3fc; --yr-border: #a9c8e8; --yr-card: #f8fbff; }
+    .year-2019 { --yr-accent: #1f6b48; --yr-soft: #e6f7ee; --yr-border: #9fd6b8; --yr-card: #f7fdf9; }
+    .year-2020 { --yr-accent: #9c5616; --yr-soft: #fdf1e3; --yr-border: #e8be91; --yr-card: #fffcf7; }
+    .year-2021 { --yr-accent: #5e3c8c; --yr-soft: #f2ecfa; --yr-border: #c7b0e3; --yr-card: #fcfaff; }
+    .year-2022 { --yr-accent: #9e3357; --yr-soft: #fcebf1; --yr-border: #e3a8bc; --yr-card: #fff9fb; }
+    .year-2023 { --yr-accent: #176b75; --yr-soft: #e5f6f8; --yr-border: #99d1d8; --yr-card: #f7fcfd; }
+    .year-2024 { --yr-accent: #6b6314; --yr-soft: #f7f5dc; --yr-border: #d4ce8c; --yr-card: #fefef6; }
+    .year-2025 { --yr-accent: #364694; --yr-soft: #ebeffc; --yr-border: #adb8e6; --yr-card: #f9faff; }
+    .year-2026 { --yr-accent: #a63d2d; --yr-soft: #fdece9; --yr-border: #e8aea5; --yr-card: #fffaf9; }
+
+    .year-legend-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border-soft);
+    }
+
+    .year-legend-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--accent-dark);
+      margin-right: 4px;
+    }
+
+    .year-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 12px;
+      border-radius: var(--radius-pill);
+      border: 1.5px solid var(--yr-border, var(--border-soft));
+      background-color: var(--yr-soft, var(--bg-main));
+      color: var(--yr-accent, var(--accent-dark));
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.15s, color 0.15s, border-color 0.15s;
+    }
+
+    .year-chip-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background-color: var(--yr-accent, var(--accent-dark));
+      display: inline-block;
+    }
+
+    .year-chip:hover {
+      border-color: var(--yr-accent, var(--accent-dark));
+    }
+
+    .year-chip.active {
+      background-color: var(--yr-accent, var(--accent-dark));
+      color: #ffffff;
+      border-color: var(--yr-accent, var(--accent-dark));
+    }
+
+    .year-chip.active .year-chip-dot {
+      background-color: #ffffff;
+    }
+
+    .q-card[class*="year-"] {
+      background-color: var(--yr-card);
+      border-color: var(--yr-border);
+      border-left: 7px solid var(--yr-accent);
+    }
+
+    .q-card[class*="year-"] .q-header {
+      border-bottom-color: var(--yr-border);
+    }
+
+    .q-card[class*="year-"] .tag-qnum,
+    .q-card[class*="year-"] .tag-year {
+      background-color: var(--yr-accent);
+      color: #ffffff;
+    }
+
+    .q-card[class*="year-"] .tag-type {
+      background-color: var(--yr-soft);
+      color: var(--yr-accent);
+      border-color: var(--yr-border);
+    }
+
+    .q-card[class*="year-"] .subq-item {
+      border-color: var(--yr-border);
+      background-color: #ffffff;
+    }
+
+    .q-card[class*="year-"] .subq-num-badge {
+      background-color: var(--yr-accent);
+      color: #ffffff;
+    }
+
+    .q-card[class*="year-"] .shared-quote {
+      border-color: var(--yr-border);
+      border-left-color: var(--yr-accent);
+      background-color: var(--yr-soft);
+    }
+
+    .q-card[class*="year-"] .q-skill-box {
+      border-left-color: var(--yr-accent);
+      background-color: var(--yr-soft);
+      color: var(--yr-accent);
+    }
+
+    .q-card[class*="year-"] .vocab-summary-bar {
+      background-color: var(--yr-soft);
+      color: var(--yr-accent);
+    }
+
+    .q-card[class*="year-"] .vocab-summary-chip {
+      border-color: var(--yr-border);
+      color: var(--yr-accent);
+    }
+
+    .q-card[class*="year-"] .vocab-target-pill {
+      background-color: var(--yr-accent);
+    }
+
+    /* Matrix year column headers & cells color coding */
+    table.matrix-table thead th[class*="year-"] {
+      background-color: var(--yr-accent);
+      color: #ffffff;
+    }
+
+    table.matrix-table td.matrix-cell-active[class*="year-"] {
+      background-color: var(--yr-soft);
+      color: var(--yr-accent);
+      border-color: var(--yr-border);
+    }
+
+    table.matrix-table td.matrix-cell-active[class*="year-"]:hover {
+      background-color: var(--yr-accent);
+      color: #ffffff;
+    }
+
+
+    .subq-filter-note {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      background-color: var(--bg-main);
+      border: 1px dashed var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 6px 12px;
+      margin: 0 0 10px;
+    }
+
+    /* Exam Character Grid Boxes */
+    .grid-fill-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 4px;
+      margin: 10px 0 12px;
+      padding: 12px 14px;
+      background-color: #ffffff;
+      border: 1.5px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      line-height: 1.4;
+    }
+
+    .grid-box {
+      display: inline-block;
+      width: 32px;
+      height: 32px;
+      border: 1.8px solid #2c4a38;
+      background-color: #fbfffc;
+      border-radius: 4px;
+      vertical-align: middle;
+    }
+
+    .grid-text {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text-main);
+      padding: 0 2px;
+      letter-spacing: 2px;
+    }
+
+    .grid-punct {
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--accent-dark);
+      padding: 0 2px;
+    }
+
+    /* Exam Paper Table Style */
+    .exam-table-wrap {
+      overflow-x: auto;
+      margin: 0 0 14px;
+    }
+
+    table.exam-table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: #ffffff;
+      border: 2px solid #2c4a38;
+      font-size: 17px;
+    }
+
+    table.exam-table th,
+    table.exam-table td {
+      border: 1.5px solid #2c4a38;
+      padding: 12px 14px;
+      vertical-align: middle;
+      line-height: 1.65;
+    }
+
+    table.exam-table thead th {
+      background-color: var(--accent-soft);
+      color: var(--accent-dark);
+      font-weight: 700;
+      text-align: center;
+    }
+
+    table.exam-table.exam-fill td {
+      text-align: left;
+      min-width: 140px;
+    }
+
+    table.exam-table.exam-fill td.blank-cell {
+      background-color: #fbfffc;
+      color: #3a5746;
+      min-height: 60px;
+    }
+
+    table.exam-table.exam-judge td {
+      text-align: center;
+    }
+
+    table.exam-table.exam-judge td:first-child {
+      text-align: left;
+      font-weight: 700;
+      background-color: #fbfffc;
+    }
+
+    .exam-bubble {
+      display: inline-block;
+      width: 24px;
+      height: 24px;
+      line-height: 22px;
+      border: 2px solid #2c4a38;
+      border-radius: 50%;
+      background-color: #ffffff;
+      vertical-align: middle;
+    }
+
+    .q-skill-box {
+      background-color: var(--bg-main);
+      border-left: 4px solid var(--accent-mid);
+      border-radius: 0 var(--radius-md) var(--radius-md) 0;
+      padding: 8px 14px;
+      font-size: 0.93rem;
+      color: var(--accent-dark);
+    }
+
+    .q-skill-label {
+      font-weight: 700;
+      margin-right: 6px;
+    }
+
+    .reveal-btn {
+      background-color: var(--accent-soft);
+      color: var(--accent-dark);
+      border: 1.5px solid var(--accent-mid);
+      border-radius: var(--radius-md);
+      padding: 6px 14px;
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .reveal-btn:hover {
+      background-color: var(--accent);
+    }
+
+    /* Matrix Table */
+    .matrix-tip {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin: 0 0 12px;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      border-radius: var(--radius-md);
+      border: 1.5px solid var(--border-soft);
+      background-color: #ffffff;
+    }
+
+    table.matrix-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 880px;
+      font-size: 0.92rem;
+    }
+
+    table.matrix-table th,
+    table.matrix-table td {
+      border: 1px solid var(--border-soft);
+      padding: 10px 8px;
+      vertical-align: top;
+      text-align: center;
+    }
+
+    table.matrix-table thead th {
+      background-color: var(--accent-dark);
+      color: #ffffff;
+      font-weight: 700;
+      position: sticky;
+      top: 0;
+      z-index: 2;
+    }
+
+    table.matrix-table th.sticky-col,
+    table.matrix-table td.sticky-col {
+      position: sticky;
+      left: 0;
+      z-index: 1;
+      text-align: left;
+      font-weight: 700;
+      min-width: 150px;
+      background-color: var(--accent-soft);
+      color: var(--accent-dark);
+    }
+
+    table.matrix-table thead th.sticky-col {
+      z-index: 3;
+      background-color: var(--accent-dark);
+      color: #ffffff;
+    }
+
+    .matrix-cell-active {
+      background-color: #f3fdf5;
+      color: var(--accent-dark);
+      cursor: pointer;
+      white-space: pre-line;
+      text-align: left !important;
+      font-size: 0.86rem;
+      line-height: 1.5;
+    }
+
+    .matrix-cell-active:hover {
+      background-color: var(--accent);
+    }
+
+    .matrix-cell-empty {
+      color: #9bb0a4;
+      background-color: #ffffff;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 36px 16px;
+      color: var(--text-muted);
+    }
+
+    /* Back to top */
+    .top-btn {
+      position: fixed;
+      right: 18px;
+      bottom: 22px;
+      background-color: var(--accent-dark);
+      color: #ffffff;
+      border: none;
+      border-radius: var(--radius-pill);
+      padding: 10px 16px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 700;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
+      cursor: pointer;
+      display: none;
+      z-index: 99;
+    }
+
+    @media (max-width: 640px) {
+      header h1 {
+        font-size: 1.25rem;
+      }
+      .tab-btn {
+        padding: 8px 14px;
+        font-size: 16px;
+      }
+      .q-card {
+        padding: 15px;
+      }
+      .subq-item {
+        padding: 12px;
+      }
+      table.exam-table {
+        font-size: 15.5px;
+      }
+      table.exam-table th,
+      table.exam-table td {
+        padding: 9px 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <h1>中國語文卷一・指定閱讀篇章歷年試題庫</h1>
+      <p>收錄二零一八年至二零二六年甲部完整試題及跨年考核紀錄，按年份分色識別、大題與分題清晰編排，支援試卷表格、填充字格與本機收藏</p>
+    </div>
+    <nav class="nav-tabs" aria-label="功能分頁">
+      <button class="tab-btn active" data-tab="browse">歷年試題查閱</button>
+      <button class="tab-btn" data-tab="matrix">跨年考核矩陣</button>
+      <button class="tab-btn" data-tab="favorites">我的收藏 <span class="badge-count" id="favCountBadge">0</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 分頁一：歷年試題查閱 -->
+    <section id="panel-browse" class="panel active">
+      <div class="card">
+        <div class="filter-grid">
+          <div class="filter-group">
+            <label for="filterPassage">指定篇章</label>
+            <select id="filterPassage">
+              <option value="">全部篇章（十六篇）</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="filterYear">考核年份</label>
+            <select id="filterYear">
+              <option value="">全部年份（二零一八至二零二六年）</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="filterType">試題題型</label>
+            <select id="filterType">
+              <option value="">全部題型</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="filterKeyword">關鍵字搜尋</label>
+            <input type="text" id="filterKeyword" placeholder="輸入字詞、句段或知識點……" />
+          </div>
+        </div>
+
+        <div class="toolbar-row">
+          <div class="stats-text" id="statsText">符合條件：0 題｜共 0 分</div>
+          <div class="toolbar-actions">
+            <div class="mode-toggle" role="group" aria-label="溫習模式切換">
+              <button class="mode-btn active" id="modeViewBtn" type="button">查閱模式</button>
+              <button class="mode-btn" id="modeQuizBtn" type="button">自測模式</button>
+            </div>
+            <button class="btn-secondary" id="resetFiltersBtn" type="button">重設篩選</button>
+          </div>
+        </div>
+
+        <div class="year-legend-bar" id="yearLegendBar" aria-label="年份顏色識別與快速篩選">
+          <span class="year-legend-title">年份色標（點擊可快速篩選）：</span>
+        </div>
+      </div>
+
+      <div id="questionList"></div>
+    </section>
+
+    <!-- 分頁二：跨年考核矩陣 -->
+    <section id="panel-matrix" class="panel">
+      <div class="card">
+        <p class="matrix-tip">提示：左右滑動表格可瀏覽全部年份；點擊任何有考核紀錄的方格，即可直接跳轉並查閱該年份該篇章的完整試題。</p>
+        <div class="table-wrap">
+          <table class="matrix-table" id="matrixTable"></table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 分頁三：我的收藏 -->
+    <section id="panel-favorites" class="panel">
+      <div class="card">
+        <div class="toolbar-row" style="border-top: none; padding-top: 0;">
+          <div class="stats-text" id="favStatsText">已收藏 0 題（資料自動保存於本機裝置）</div>
+          <button class="btn-secondary" id="clearFavBtn" type="button">清空全部收藏</button>
+        </div>
+      </div>
+      <div id="favList"></div>
+    </section>
+  </main>
+
+  <button class="top-btn" id="topBtn" type="button" aria-label="回到頂部">回到頂部</button>
+
+  <script>
+    const APP_DATA = {"questions": [{"id": "q_1", "year": 2018, "passage": "逍遙遊 / 廉頗藺相如列傳 / 出師表 / 師說 / 六國論", "qnum": "1", "type": "字詞解釋", "typeGroups": ["字詞解釋"], "score": 5, "content": "今子有大樹，患其無用。《逍遙遊》 患 大王見臣列觀，禮節甚倨。《廉頗藺相如列傳》 倨 陟罰臧否，不宜異同。《出師表》 否 人非生而知之者，孰能無惑？《師說》 孰 諸侯之所大患，固不在戰矣。《六國論》 固", "skill": "1.(i) 詞義理解（患）；1.(ii) 詞義理解（倨）；1.(iii) 詞義理解（否）；1.(iv) 詞義理解（孰）；1.(v) 詞義理解（固）", "examTable": null, "vocabGroup": {"stem": "試解釋以下文句中的粗體字，並把答案寫在橫線上。", "items": [{"qnum": "1.(i)", "subLabel": "(i)", "passage": "逍遙遊", "score": 1, "sentence": "今子有大樹，患其無用。《逍遙遊》", "word": "患", "skill": "詞義理解（患）"}, {"qnum": "1.(ii)", "subLabel": "(ii)", "passage": "廉頗藺相如列傳", "score": 1, "sentence": "大王見臣列觀，禮節甚倨。《廉頗藺相如列傳》", "word": "倨", "skill": "詞義理解（倨）"}, {"qnum": "1.(iii)", "subLabel": "(iii)", "passage": "出師表", "score": 1, "sentence": "陟罰臧否，不宜異同。《出師表》", "word": "否", "skill": "詞義理解（否）"}, {"qnum": "1.(iv)", "subLabel": "(iv)", "passage": "師說", "score": 1, "sentence": "人非生而知之者，孰能無惑？《師說》", "word": "孰", "skill": "詞義理解（孰）"}, {"qnum": "1.(v)", "subLabel": "(v)", "passage": "六國論", "score": 1, "sentence": "諸侯之所大患，固不在戰矣。《六國論》", "word": "固", "skill": "詞義理解（固）"}]}, "subQuestions": null}, {"id": "q_2", "year": 2018, "passage": "勸學", "qnum": "2", "type": "填表題", "typeGroups": ["填表題"], "score": 6, "content": "試根據《勸學》一文的內容，以自己的文句把答案填寫在下表之內：\n【例子】假舟楫者：不擅游泳，卻可以橫渡江河。\n【說明的道理】(i) ________________\n(ii) 騏驥：________________\n【說明的道理】(iii) ________________", "skill": "比喻論證與說理", "examTable": {"stem": "試根據《勸學》一文的內容，以自己的文句把答案填寫在下表之內。", "kind": "fill", "headers": ["例子", "說明的道理"], "rows": [["假舟楫者：不擅游泳，卻可以橫渡江河。", "(i) ＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿"], ["(ii) 騏驥：＿＿＿＿＿＿＿＿＿＿＿＿＿＿", "(iii) ＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿"]]}, "vocabGroup": null, "subQuestions": null}, {"id": "q_3", "year": 2018, "passage": "勸學", "qnum": "3", "type": "問答題", "typeGroups": ["問答題"], "score": 2, "content": "在《勸學》一文中，作者說「學不可以已」。試以自己的文句說明不斷學習的好處。", "skill": "理解篇章主旨", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_4", "year": 2018, "passage": "勸學", "qnum": "4", "type": "選擇題", "typeGroups": ["選擇題"], "score": 2, "content": "綜合《勸學》全文，作者運用了什麼手法說理？\n(1) 對比  (2) 比喻  (3) 設問  (4) 襯托\nA. (1)、(2)\nB. (1)、(4)\nC. (2)、(3)\nD. (2)、(4)", "skill": "修辭與說理手法", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_5", "year": 2018, "passage": "出師表", "qnum": "5", "type": "問答題", "typeGroups": ["問答題"], "score": 4, "content": "在《出師表》一文中，諸葛亮認為重用郭攸之、向寵等人，會為「宮中」和「營中」帶來什麼好處？試以自己的文句分別說明。\n(i) 宮中：________________\n(ii) 營中：________________", "skill": "文章內容理解與歸納", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_6", "year": 2018, "passage": "出師表", "qnum": "6", "type": "選擇題", "typeGroups": ["選擇題"], "score": 2, "content": "綜合《出師表》一文諸葛亮對後主的忠告，可見後主有何缺失？\n(1) 貪圖安逸  (2) 遠賢親佞  (3) 不納忠言  (4) 賞罰不公\nA. (1)、(2)\nB. (3)、(4)\nC. (1)、(3)、(4)\nD. (2)、(3)、(4)", "skill": "人物分析與文意理解", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_7", "year": 2018, "passage": "出師表", "qnum": "7", "type": "問答題", "typeGroups": ["問答題"], "score": 4, "content": "「表」為臣下向君主進言的文體，內容多為事理的陳述和分析，惟《出師表》一文帶有明顯的個人感情。諸葛亮為什麼這樣寫？試舉一例說明。", "skill": "文體特色與抒情手法", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_8", "year": 2018, "passage": "青玉案·元夕", "qnum": "8", "type": "摘錄題／問答題", "typeGroups": ["摘錄／默寫題", "問答題"], "score": 5, "content": "試根據《青玉案》一詞，回答下列問題：  作者在哪一刻以及在哪個地方找到心上人？試摘錄有關詞句作答。 作者抒述了什麼情懷？他又怎樣抒述這種情懷？試綜合全文分析說明。", "skill": "8.(i) 詞句摘錄；8.(ii) 情感寄托與抒情手法", "examTable": null, "vocabGroup": null, "subQuestions": {"stem": "試根據《青玉案》一詞，回答下列問題：", "quote": "", "items": [{"qnum": "8.(i)", "type": "摘錄題", "score": 1, "content": "作者在哪一刻以及在哪個地方找到心上人？試摘錄有關詞句作答。", "skill": "詞句摘錄", "gridFill": [{"t": "blank", "n": 4}, {"t": "punct", "v": "，"}, {"t": "blank", "n": 4}, {"t": "punct", "v": "，"}, {"t": "blank", "n": 5}, {"t": "punct", "v": "。"}], "typeGroup": "摘錄／默寫題"}, {"qnum": "8.(ii)", "type": "問答題", "score": 4, "content": "作者抒述了什麼情懷？他又怎樣抒述這種情懷？試綜合全文分析說明。", "skill": "情感寄托與抒情手法", "typeGroup": "問答題"}]}}, {"id": "q_9", "year": 2019, "passage": "勸學 / 廉頗藺相如列傳 / 出師表", "qnum": "1", "type": "字詞解釋", "typeGroups": ["字詞解釋"], "score": 6, "content": "吾嘗終日而思矣，不如須臾之所學也……《勸學》 須臾 乃使其從者衣褐，懷其璧，從徑道亡……《廉頗藺相如列傳》 衣 臣本布衣，躬耕於南陽……《出師表》 躬", "skill": "1.(i) 詞義理解（須臾）；1.(ii) 詞類活用（衣）；1.(iii) 詞義理解（躬）", "examTable": null, "vocabGroup": {"stem": "試解釋以下文句中的粗體字，並把答案寫在橫線上。", "items": [{"qnum": "1.(i)", "subLabel": "(i)", "passage": "勸學", "score": 2, "sentence": "吾嘗終日而思矣，不如須臾之所學也……《勸學》", "word": "須臾", "skill": "詞義理解（須臾）"}, {"qnum": "1.(ii)", "subLabel": "(ii)", "passage": "廉頗藺相如列傳", "score": 2, "sentence": "乃使其從者衣褐，懷其璧，從徑道亡……《廉頗藺相如列傳》", "word": "衣", "skill": "詞類活用（衣）"}, {"qnum": "1.(iii)", "subLabel": "(iii)", "passage": "出師表", "score": 2, "sentence": "臣本布衣，躬耕於南陽……《出師表》", "word": "躬", "skill": "詞義理解（躬）"}]}, "subQuestions": null}, {"id": "q_10", "year": 2019, "passage": "岳陽樓記", "qnum": "2", "type": "語體文翻譯", "typeGroups": ["語體文翻譯"], "score": 3, "content": "試根據文意把以下文句譯為語體文：\n微斯人，吾誰與歸！《岳陽樓記》", "skill": "文言句式與翻譯", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_11", "year": 2019, "passage": "論仁論孝論君子", "qnum": "3", "type": "選擇題／問答題", "typeGroups": ["選擇題", "問答題"], "score": 7, "content": "試根據以下《論仁、論孝、論君子》中論孝的章節回答所附問題： 樊遲御，子告之曰：「孟孫問孝於我，我對曰，無違。」樊遲曰：「何謂也？」子曰：「生事之以禮；死葬之以禮，祭之以禮。」\n子曰：「事父母幾諫，見志不從，又敬不違，勞而不怨。」 「無違」和「不違」分別指什麼？\nA. 「無違」指不要違反自己的心志；「不違」指不要違反父母的意願。\nB. 「無違」指不要違反父母的意願；「不違」指不要違反自己的心志。\nC. 「無違」指不要違反禮法；「不違」指不要違反父母的意願。\nD. 「無違」指不要違反父母的意願；「不違」指不要違反禮法。 孔子說要做到「無違」和「不違」才是孝，但是有人批評在實踐時可能會有矛盾。試指出在什麼情況下兩者可能會有矛盾。 孔子會怎樣回應以上批評？試就有關章節或研習所得略加說明。", "skill": "3.(i) 儒家思想概念辨析；3.(ii) 思想邏輯分析；3.(iii) 文化理解與文意申述", "examTable": null, "vocabGroup": null, "subQuestions": {"stem": "試根據以下《論仁、論孝、論君子》中論孝的章節回答所附問題：", "quote": "樊遲御，子告之曰：「孟孫問孝於我，我對曰，無違。」樊遲曰：「何謂也？」子曰：「生事之以禮；死葬之以禮，祭之以禮。」\n子曰：「事父母幾諫，見志不從，又敬不違，勞而不怨。」", "items": [{"qnum": "3.(i)", "type": "選擇題", "score": 2, "content": "「無違」和「不違」分別指什麼？\nA. 「無違」指不要違反自己的心志；「不違」指不要違反父母的意願。\nB. 「無違」指不要違反父母的意願；「不違」指不要違反自己的心志。\nC. 「無違」指不要違反禮法；「不違」指不要違反父母的意願。\nD. 「無違」指不要違反父母的意願；「不違」指不要違反禮法。", "skill": "儒家思想概念辨析", "typeGroup": "選擇題"}, {"qnum": "3.(ii)", "type": "問答題", "score": 2, "content": "孔子說要做到「無違」和「不違」才是孝，但是有人批評在實踐時可能會有矛盾。試指出在什麼情況下兩者可能會有矛盾。", "skill": "思想邏輯分析", "typeGroup": "問答題"}, {"qnum": "3.(iii)", "type": "問答題", "score": 3, "content": "孔子會怎樣回應以上批評？試就有關章節或研習所得略加說明。", "skill": "文化理解與文意申述", "typeGroup": "問答題"}]}}, {"id": "q_12", "year": 2019, "passage": "山居秋暝", "qnum": "4", "type": "選擇題／摘錄題", "typeGroups": ["選擇題", "摘錄／默寫題"], "score": 4, "content": "試根據《山居秋暝》一詩，回答下列問題：  《山居秋暝》屬什麼體裁？\nA. 古詩\nB. 樂府\nC. 律詩\nD. 絕句 試摘錄運用「以動襯靜」的手法描寫山居幽靜的一聯。", "skill": "4.(i) 詩歌體裁分類；4.(ii) 修辭手法與名句摘錄", "examTable": null, "vocabGroup": null, "subQuestions": {"stem": "試根據《山居秋暝》一詩，回答下列問題：", "quote": "", "items": [{"qnum": "4.(i)", "type": "選擇題", "score": 2, "content": "《山居秋暝》屬什麼體裁？\nA. 古詩\nB. 樂府\nC. 律詩\nD. 絕句", "skill": "詩歌體裁分類", "typeGroup": "選擇題"}, {"qnum": "4.(ii)", "type": "摘錄題", "score": 2, "content": "試摘錄運用「以動襯靜」的手法描寫山居幽靜的一聯。", "skill": "修辭手法與名句摘錄", "gridFill": [{"t": "blank", "n": 5}, {"t": "punct", "v": "，"}, {"t": "blank", "n": 5}, {"t": "punct", "v": "。"}], "typeGroup": "摘錄／默寫題"}]}}, {"id": "q_13", "year": 2019, "passage": "始得西山宴遊記", "qnum": "5", "type": "選擇題", "typeGroups": ["選擇題"], "score": 2, "content": "下文節錄自《始得西山宴遊記》。以下哪一項最能概括整段文字的特色？\n「其隙也，則施施而行，漫漫而遊。日與其徒上高山，入深林，窮迴谿；幽泉怪石，無遠不到。到則披草而坐，傾壼而醉，醉則更相枕以臥。意有所極，夢亦同趣。覺而起，起而歸。」\nA. 音韻鏗鏘洪亮\nB. 文氣磅礡恢宏\nC. 對仗工整合度\nD. 駢散交錯有致", "skill": "散文語言與風格特色", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_14", "year": 2019, "passage": "始得西山宴遊記", "qnum": "6", "type": "問答題", "typeGroups": ["問答題"], "score": 5, "content": "就《始得西山宴遊記》一文所述，作者在西山之巔所見的景物有何特別之處？試以自己的文句指出一項。（2分）為什麼有關景物可使他從「恆惴慄」的心情中釋放出來？試略加說明。（3分）\n(i) 景物特別之處：________________\n(ii) 說明：________________", "skill": "景物描寫與情景交融", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_15", "year": 2020, "passage": "岳陽樓記 / 出師表 / 師說", "qnum": "1", "type": "字詞解釋", "typeGroups": ["字詞解釋"], "score": 6, "content": "屬予作文以記之。《岳陽樓記》 屬 侍中、尚書、長史、參軍，此悉貞良死節之臣……《出師表》 悉 吾師道也，夫庸知其年之先後生於吾乎？《師說》 庸", "skill": "1.(i) 通假字與詞義理解；1.(ii) 詞義理解（悉）；1.(iii) 虛詞與詞義理解（庸）", "examTable": null, "vocabGroup": {"stem": "試解釋以下文句中的粗體字，並把答案寫在橫線上。", "items": [{"qnum": "1.(i)", "subLabel": "(i)", "passage": "岳陽樓記", "score": 2, "sentence": "屬予作文以記之。《岳陽樓記》", "word": "屬", "skill": "通假字與詞義理解"}, {"qnum": "1.(ii)", "subLabel": "(ii)", "passage": "出師表", "score": 2, "sentence": "侍中、尚書、長史、參軍，此悉貞良死節之臣……《出師表》", "word": "悉", "skill": "詞義理解（悉）"}, {"qnum": "1.(iii)", "subLabel": "(iii)", "passage": "師說", "score": 2, "sentence": "吾師道也，夫庸知其年之先後生於吾乎？《師說》", "word": "庸", "skill": "虛詞與詞義理解（庸）"}]}, "subQuestions": null}, {"id": "q_16", "year": 2020, "passage": "廉頗藺相如列傳", "qnum": "2", "type": "語體文翻譯", "typeGroups": ["語體文翻譯"], "score": 3, "content": "試根據文意把以下文句譯為語體文：\n臣誠恐見欺於王而負趙。《廉頗藺相如列傳》", "skill": "被動句式與語體文翻譯", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_17", "year": 2020, "passage": "登樓", "qnum": "3", "type": "摘錄題", "typeGroups": ["摘錄／默寫題"], "score": 2, "content": "杜甫《登樓》寫登樓所見景物，氣象恢宏。試摘錄有關詩句。", "skill": "詩句默寫與景物描寫", "examTable": null, "vocabGroup": null, "subQuestions": null, "gridFill": [{"t": "blank", "n": 7}, {"t": "punct", "v": "，"}, {"t": "blank", "n": 7}, {"t": "punct", "v": "。"}]}, {"id": "q_18", "year": 2020, "passage": "登樓", "qnum": "4", "type": "填表題", "typeGroups": ["填表題"], "score": 4, "content": "杜甫《登樓》一詩借用典故以抒懷。試以自己的文句完成下表：\n【典故】後主 | 【典故內容】(i) ________________ | 【所抒發的情懷】慨歎當時君主昏庸，沒有賢臣輔助。\n【典故】諸葛亮 | 【典故內容】相傳諸葛亮遇劉備前，喜歡吟誦《梁甫吟》。 | 【所抒發的情懷】(ii) ________________", "skill": "典故運用與情懷表達", "examTable": {"stem": "杜甫《登樓》一詩借用典故以抒懷。試以自己的文句完成下表。", "kind": "fill", "headers": ["典故", "典故內容", "所抒發的情懷"], "rows": [["後主", "(i) ＿＿＿＿＿＿＿＿＿＿＿＿＿＿", "慨歎當時君主昏庸，沒有賢臣輔助。"], ["諸葛亮", "相傳諸葛亮遇劉備前，喜歡吟誦《梁甫吟》。", "(ii) ＿＿＿＿＿＿＿＿＿＿＿＿＿＿"]]}, "vocabGroup": null, "subQuestions": null}, {"id": "q_19", "year": 2020, "passage": "六國論", "qnum": "5", "type": "選擇題／問答題", "typeGroups": ["選擇題", "問答題"], "score": 5, "content": "試根據以下《六國論》引文，回答所附問題： 「然則諸侯之地有限，暴秦之欲無厭，奉之彌繁，侵之愈急，故不戰而強弱勝負已判矣。至於顛覆，理固宜然。古人云：『以地事秦，猶抱薪救火，薪不盡，火不滅。』此言得之。」 引文運用了什麼說理手法？\n(1) 夾敘夾議  (2) 先破後立  (3) 比喻說理  (4) 引用說明\nA. (1)、(2)\nB. (3)、(4)\nC. (1)、(2)、(4)\nD. (2)、(3)、(4) 作者以「抱薪救火」說明什麼道理？試以自己的文句說明。", "skill": "5.(i) 論證手法分析；5.(ii) 寓意與說理分析", "examTable": null, "vocabGroup": null, "subQuestions": {"stem": "試根據以下《六國論》引文，回答所附問題：", "quote": "「然則諸侯之地有限，暴秦之欲無厭，奉之彌繁，侵之愈急，故不戰而強弱勝負已判矣。至於顛覆，理固宜然。古人云：『以地事秦，猶抱薪救火，薪不盡，火不滅。』此言得之。」", "items": [{"qnum": "5.(i)", "type": "選擇題", "score": 2, "content": "引文運用了什麼說理手法？\n(1) 夾敘夾議  (2) 先破後立  (3) 比喻說理  (4) 引用說明\nA. (1)、(2)\nB. (3)、(4)\nC. (1)、(2)、(4)\nD. (2)、(3)、(4)", "skill": "論證手法分析", "typeGroup": "選擇題"}, {"qnum": "5.(ii)", "type": "問答題", "score": 3, "content": "作者以「抱薪救火」說明什麼道理？試以自己的文句說明。", "skill": "寓意與說理分析", "typeGroup": "問答題"}]}}, {"id": "q_20", "year": 2020, "passage": "岳陽樓記 / 論仁論孝論君子", "qnum": "6", "type": "選擇題／填空題", "typeGroups": ["選擇題", "填空題"], "score": 4, "content": "試根據《岳陽樓記》及《論仁、論孝、論君子》的內容，回答下列問題：  《岳陽樓記》中，范仲淹認為古仁人「進亦憂，退亦憂」。「憂」的對象是：\nA. 「進」則憂人民，「退」則憂君主。\nB. 「進」則憂君主，「退」則憂人民。\nC. 「進」則憂人民，「退」則憂自己。\nD. 「進」則憂自己，「退」則憂人民。 在「論君子」的章節中，孔子認為君子「不憂不懼」。「不憂」的對象是：________________", "skill": "6.(i) 文本內容比較與理解；6.(ii) 儒家君子特質", "examTable": null, "vocabGroup": null, "subQuestions": {"stem": "試根據《岳陽樓記》及《論仁、論孝、論君子》的內容，回答下列問題：", "quote": "", "items": [{"qnum": "6.(i)", "type": "選擇題", "score": 2, "content": "《岳陽樓記》中，范仲淹認為古仁人「進亦憂，退亦憂」。「憂」的對象是：\nA. 「進」則憂人民，「退」則憂君主。\nB. 「進」則憂君主，「退」則憂人民。\nC. 「進」則憂人民，「退」則憂自己。\nD. 「進」則憂自己，「退」則憂人民。", "skill": "文本內容比較與理解", "passage": "岳陽樓記 / 論仁論孝論君子", "typeGroup": "選擇題"}, {"qnum": "6.(ii)", "type": "填空題", "score": 2, "content": "在「論君子」的章節中，孔子認為君子「不憂不懼」。「不憂」的對象是：________________", "skill": "儒家君子特質", "passage": "論仁論孝論君子", "typeGroup": "填空題"}]}}, {"id": "q_21", "year": 2020, "passage": "論仁論孝論君子 / 岳陽樓記", "qnum": "7", "type": "問答題", "typeGroups": ["問答題"], "score": 3, "content": "承上題，君子的「不憂」與古仁人的「憂」對象各有不同，試任擇其一，說明對你的啟發。", "skill": "現實批判與個人啟發", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_22", "year": 2021, "passage": "魚我所欲也 / 逍遙遊", "qnum": "1", "type": "字詞解釋", "typeGroups": ["字詞解釋"], "score": 4, "content": "鄉為身死而不受，今為妻妾之奉為之。《魚我所欲也》 鄉 魏王貽我大瓠之種，我樹之成而實五石。《逍遙遊》(節錄) 樹", "skill": "1.(i) 通假字（鄉/向）；1.(ii) 詞類活用（樹）", "examTable": null, "vocabGroup": {"stem": "試解釋以下文句中的粗體字，並把答案寫在橫線上。", "items": [{"qnum": "1.(i)", "subLabel": "(i)", "passage": "魚我所欲也", "score": 2, "sentence": "鄉為身死而不受，今為妻妾之奉為之。《魚我所欲也》", "word": "鄉", "skill": "通假字（鄉/向）"}, {"qnum": "1.(ii)", "subLabel": "(ii)", "passage": "逍遙遊", "score": 2, "sentence": "魏王貽我大瓠之種，我樹之成而實五石。《逍遙遊》(節錄)", "word": "樹", "skill": "詞類活用（樹）"}]}, "subQuestions": null}, {"id": "q_23", "year": 2021, "passage": "論仁論孝論君子", "qnum": "2", "type": "默寫/摘錄", "typeGroups": ["摘錄／默寫題"], "score": 2, "content": "《論仁、論孝、論君子》其中一則說君子的心胸坦率寬大，小人卻局促憂愁。試摘錄有關句子。", "skill": "文言語錄默寫", "examTable": null, "vocabGroup": null, "subQuestions": null, "gridFill": [{"t": "text", "v": "子曰：「"}, {"t": "blank", "n": 5}, {"t": "punct", "v": "，"}, {"t": "blank", "n": 5}, {"t": "punct", "v": "。」"}]}, {"id": "q_24", "year": 2021, "passage": "逍遙遊", "qnum": "3", "type": "選擇題", "typeGroups": ["選擇題"], "score": 2, "content": "《逍遙遊》(節錄)一文，惠子以大瓠為喻有何目的？\nA. 批評莊子的學說看似宏大，卻不切實際。\nB. 諷刺莊子愚昧，不明不同事物各有其用。\nC. 諷刺世人不懂變通，心裏好像塞滿蓬草。\nD. 批評大瓠虛有其表，並沒有實際的用途。", "skill": "寓言說理分析", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_25", "year": 2021, "passage": "逍遙遊", "qnum": "4", "type": "判斷題", "typeGroups": ["判斷題"], "score": 4, "content": "根據《逍遙遊》(節錄)一文，下列何者拙於用大？何者擅於用大？又或是無從判斷？\n(i) 宋人：【拙於用大 / 擅於用大 / 無從判斷】\n(ii) 客人：【拙於用大 / 擅於用大 / 無從判斷】", "skill": "寓言人物分析", "examTable": {"stem": "根據《逍遙遊》（節錄）一文，下列何者拙於用大？何者擅於用大？又或是無從判斷？", "kind": "judge", "headers": ["人物", "拙於用大", "擅於用大", "無從判斷"], "rows": [["(i) 宋人", "○", "○", "○"], ["(ii) 客人", "○", "○", "○"]]}, "vocabGroup": null, "subQuestions": null}, {"id": "q_26", "year": 2021, "passage": "逍遙遊", "qnum": "5", "type": "選擇題", "typeGroups": ["選擇題"], "score": 2, "content": "《逍遙遊》(節錄)一文，莊子以狸狌為喻說明什麼道理？\nA. 為了生活而奔波者，容易夭折短壽。\nB. 為了生活而奔波者，難免勞苦困頓。\nC. 凡有機心者，機關算盡卻反遭陷害。\nD. 凡有機心者，精神被桎梏而不自由。", "skill": "道家思想寓意分析", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_27", "year": 2021, "passage": "逍遙遊", "qnum": "6", "type": "問答題", "typeGroups": ["問答題"], "score": 4, "content": "《逍遙遊》(節錄)一文，莊子如何以樗樹為喻抒發對人生的感悟？試綜合有關內容說明。", "skill": "象徵手法與人生哲理", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_28", "year": 2021, "passage": "念奴嬌·赤壁懷古", "qnum": "7", "type": "問答題", "typeGroups": ["問答題"], "score": 6, "content": "試根據《念奴嬌·赤壁懷古》回答下列問題：  作者藉「大江東去」抒發對人生的感慨。試就江水的意象說明。 作者在詞的末句藉「江月」抒發對人生的感悟。試就月亮的意象說明。", "skill": "7.(i) 意象分析與情感表達；7.(ii) 意象分析與人生感悟", "examTable": null, "vocabGroup": null, "subQuestions": {"stem": "試根據《念奴嬌·赤壁懷古》回答下列問題：", "quote": "", "items": [{"qnum": "7.(i)", "type": "問答題", "score": 3, "content": "作者藉「大江東去」抒發對人生的感慨。試就江水的意象說明。", "skill": "意象分析與情感表達", "typeGroup": "問答題"}, {"qnum": "7.(ii)", "type": "問答題", "score": 3, "content": "作者在詞的末句藉「江月」抒發對人生的感悟。試就月亮的意象說明。", "skill": "意象分析與人生感悟", "typeGroup": "問答題"}]}}, {"id": "q_29", "year": 2022, "passage": "論仁論孝論君子 / 逍遙遊", "qnum": "1", "type": "字詞解釋", "typeGroups": ["字詞解釋"], "score": 4, "content": "不仁者，不可以久處約，不可以長處樂。《論仁、論孝、論君子》 約 今子之言，大而無用，眾所同去也。《逍遙遊》(節錄) 去", "skill": "1.(i) 詞義理解（約）；1.(ii) 古今異義（去）", "examTable": null, "vocabGroup": {"stem": "試解釋以下文句中的粗體字，並把答案寫在橫線上。", "items": [{"qnum": "1.(i)", "subLabel": "(i)", "passage": "論仁論孝論君子", "score": 2, "sentence": "不仁者，不可以久處約，不可以長處樂。《論仁、論孝、論君子》", "word": "約", "skill": "詞義理解（約）"}, {"qnum": "1.(ii)", "subLabel": "(ii)", "passage": "逍遙遊", "score": 2, "sentence": "今子之言，大而無用，眾所同去也。《逍遙遊》(節錄)", "word": "去", "skill": "古今異義（去）"}]}, "subQuestions": null}, {"id": "q_30", "year": 2022, "passage": "廉頗藺相如列傳", "qnum": "2", "type": "選擇題", "typeGroups": ["選擇題"], "score": 2, "content": "「者」是常見的文言虛詞，以下哪一句中的「者」字，與「吾所以為此者，以先國家之急而後私讎也。」一句中，「者」字的用法最接近？\nA. 二者不可得兼，舍魚而取熊掌者也。\nB. 嗟夫！予嘗求古仁人之心，或異二者之為。\nC. 宋人有善為不龜手之藥者，世世以洴澼絖為事。\nD. 然侍衛之臣，不懈於內；忠志之士，忘身於外者，蓋追先帝之殊遇，欲報之於陛下也。", "skill": "虛詞用法辨析（者）", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_31", "year": 2022, "passage": "論仁論孝論君子 / 岳陽樓記 / 廉頗藺相如列傳", "qnum": "3", "type": "選擇題", "typeGroups": ["選擇題"], "score": 2, "content": "以下哪一句是文言倒裝句？\nA. 君子病無能焉，不病人之不己知也。\nB. 先天下之憂而憂，後天下之樂而樂。\nC. 相如雖駑，獨畏廉將軍哉？\nD. 臣誠恐見欺於王而負趙。", "skill": "文言倒裝句式辨析", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_32", "year": 2022, "passage": "魚我所欲也", "qnum": "4", "type": "問答題", "typeGroups": ["問答題"], "score": 3, "content": "《魚我所欲也》一文，孟子從正反兩方面論述「義」比「生」更為重要。試加以說明。", "skill": "正反論證邏輯分析", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_33", "year": 2022, "passage": "魚我所欲也", "qnum": "5", "type": "問答題", "typeGroups": ["問答題"], "score": 5, "content": "試根據《魚我所欲也》一文，回答下列問題：  「此之謂失其本心」一句中，「本心」指的是什麼？ 現今社會過於重視利益而引發不少問題，孟子提倡保有「本心」，重視人的「價值」，對現今社會有何提醒？試舉一個與教育相關的現象為例說明。", "skill": "5.(i) 性善論概念理解；5.(ii) 儒家哲學現實應用", "examTable": null, "vocabGroup": null, "subQuestions": {"stem": "試根據《魚我所欲也》一文，回答下列問題：", "quote": "", "items": [{"qnum": "5.(i)", "type": "問答題", "score": 1, "content": "「此之謂失其本心」一句中，「本心」指的是什麼？", "skill": "性善論概念理解", "typeGroup": "問答題"}, {"qnum": "5.(ii)", "type": "問答題", "score": 4, "content": "現今社會過於重視利益而引發不少問題，孟子提倡保有「本心」，重視人的「價值」，對現今社會有何提醒？試舉一個與教育相關的現象為例說明。", "skill": "儒家哲學現實應用", "typeGroup": "問答題"}]}}, {"id": "q_34", "year": 2022, "passage": "聲聲慢·秋情", "qnum": "6", "type": "摘錄題／選擇題／問答題", "typeGroups": ["摘錄／默寫題", "選擇題", "問答題"], "score": 8, "content": "根據《聲聲慢》一詞，回答以下問題：  作者在詞的開端以七組疊字抒情。試摘錄有關詞句。 承上題，上述詞句有何特色？\n(1) 情感層層遞進  (2) 文字婉約含蓄  (3) 音調轉折急促  (4) 句式對仗工整\nA. (1)、(3)\nB. (2)、(4)\nC. (1)、(4)\nD. (2)、(3) 作者看到鴻雁後勾起了什麼愁緒？為什麼？試加以說明。", "skill": "6.(i) 疊字詞句摘錄；6.(ii) 聲律與抒情特色；6.(iii) 借物抒情與意象解析", "examTable": null, "vocabGroup": null, "subQuestions": {"stem": "根據《聲聲慢》一詞，回答以下問題：", "quote": "", "items": [{"qnum": "6.(i)", "type": "摘錄題", "score": 2, "content": "作者在詞的開端以七組疊字抒情。試摘錄有關詞句。", "skill": "疊字詞句摘錄", "gridFill": [{"t": "blank", "n": 4}, {"t": "punct", "v": "，"}, {"t": "blank", "n": 4}, {"t": "punct", "v": "，"}, {"t": "blank", "n": 6}, {"t": "punct", "v": "。"}], "typeGroup": "摘錄／默寫題"}, {"qnum": "6.(ii)", "type": "選擇題", "score": 2, "content": "承上題，上述詞句有何特色？\n(1) 情感層層遞進  (2) 文字婉約含蓄  (3) 音調轉折急促  (4) 句式對仗工整\nA. (1)、(3)\nB. (2)、(4)\nC. (1)、(4)\nD. (2)、(3)", "skill": "聲律與抒情特色", "typeGroup": "選擇題"}, {"qnum": "6.(iii)", "type": "問答題", "score": 4, "content": "作者看到鴻雁後勾起了什麼愁緒？為什麼？試加以說明。", "skill": "借物抒情與意象解析", "typeGroup": "問答題"}]}}, {"id": "q_35", "year": 2023, "passage": "論仁論孝論君子 / 始得西山宴遊記", "qnum": "1", "type": "字詞解釋", "typeGroups": ["字詞解釋"], "score": 4, "content": "君子去仁，惡乎成名？《論仁、論孝、論君子》 惡 然後知吾嚮之未始遊，遊於是乎始……《始得西山宴遊記》 嚮", "skill": "1.(i) 疑問代詞（惡）；1.(ii) 通假字（嚮/向）", "examTable": null, "vocabGroup": {"stem": "試解釋以下文句中的粗體字，並把答案寫在橫線上。", "items": [{"qnum": "1.(i)", "subLabel": "(i)", "passage": "論仁論孝論君子", "score": 2, "sentence": "君子去仁，惡乎成名？《論仁、論孝、論君子》", "word": "惡", "skill": "疑問代詞（惡）"}, {"qnum": "1.(ii)", "subLabel": "(ii)", "passage": "始得西山宴遊記", "score": 2, "sentence": "然後知吾嚮之未始遊，遊於是乎始……《始得西山宴遊記》", "word": "嚮", "skill": "通假字（嚮/向）"}]}, "subQuestions": null}, {"id": "q_36", "year": 2023, "passage": "勸學", "qnum": "2", "type": "選擇題", "typeGroups": ["選擇題"], "score": 2, "content": "試指出以下文句中粗體字的意思：\n木直中繩，輮以為輪……《勸學》\nA. 內裏\nB. 中間\nC. 捆綁\nD. 符合", "skill": "字詞多義理解（中）", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_37", "year": 2023, "passage": "廉頗藺相如列傳", "qnum": "3", "type": "選擇題", "typeGroups": ["選擇題"], "score": 2, "content": "以下句子均摘錄自《廉頗藺相如列傳》，哪兩句是被動句？\n(1) 欲予秦，秦城恐不可得，徒見欺……\n(2) 夫趙彊而燕弱，而君幸於趙王……\n(3) 秦王與趙王會飲，令趙王鼓瑟。\n(4) 臣所以去親戚而事君者，徒慕君之高義也。\nA. (1)、(2)\nB. (1)、(4)\nC. (2)、(3)\nD. (3)、(4)", "skill": "被動句式辨析", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_38", "year": 2023, "passage": "月下獨酌", "qnum": "4", "type": "選擇題", "typeGroups": ["選擇題"], "score": 2, "content": "《月下獨酌》屬於哪一種體裁？\nA. 古詩\nB. 律詩\nC. 絕句\nD. 排律", "skill": "詩歌體裁分類", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_39", "year": 2023, "passage": "論仁論孝論君子", "qnum": "5", "type": "填空題", "typeGroups": ["填空題"], "score": 2, "content": "根據《論仁、論孝、論君子》一文，填補下列空格：", "skill": "經文默寫與填空", "examTable": null, "vocabGroup": null, "subQuestions": null, "gridFill": [{"t": "text", "v": "子曰：「君子"}, {"t": "blank", "n": 4}, {"t": "punct", "v": "，"}, {"t": "blank", "n": 4}, {"t": "punct", "v": "，"}, {"t": "text", "v": "孫以出之，信以成之。君子哉！」"}]}, {"id": "q_40", "year": 2023, "passage": "廉頗藺相如列傳", "qnum": "6", "type": "問答題", "typeGroups": ["問答題"], "score": 4, "content": "以下引文摘錄自《廉頗藺相如列傳》，這段對答凸顯了藺相如什麼形象？試指出一項並加以說明。\n秦之羣臣曰：「請以趙十五城為秦王壽。」藺相如亦曰：「請以秦之咸陽為趙王壽。」", "skill": "人物形象分析", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_41", "year": 2023, "passage": "廉頗藺相如列傳", "qnum": "7", "type": "問答題", "typeGroups": ["問答題"], "score": 4, "content": "《廉頗藺相如列傳》(節錄)一文敘事詳略得宜。試以「完璧歸趙」為例說明。", "skill": "剪裁與敘事手法", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_42", "year": 2023, "passage": "月下獨酌", "qnum": "8", "type": "問答題", "typeGroups": ["問答題"], "score": 4, "content": "有論者認為《月下獨酌》一詩，作者的情感起伏不定，雖似是排解了憂思，實未能排解。你同意嗎？試綜合說明。", "skill": "詩歌情感深層剖析", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_43", "year": 2024, "passage": "始得西山宴遊記 / 六國論 / 念奴嬌·赤壁懷古", "qnum": "1", "type": "字詞解釋", "typeGroups": ["字詞解釋"], "score": 3, "content": "自余為僇人，居是州，恒惴慄。《始得西山宴遊記》 是 六國互喪，率賂秦耶？《六國論》 率 多情應笑我，早生華髮。《念奴嬌·赤壁懷古》 華", "skill": "1.(i) 指示代詞（是）；1.(ii) 副詞意思（率）；1.(iii) 古今異義/通假（華）", "examTable": null, "vocabGroup": {"stem": "試解釋以下文句中的粗體字，並把答案寫在橫線上。", "items": [{"qnum": "1.(i)", "subLabel": "(i)", "passage": "始得西山宴遊記", "score": 1, "sentence": "自余為僇人，居是州，恒惴慄。《始得西山宴遊記》", "word": "是", "skill": "指示代詞（是）"}, {"qnum": "1.(ii)", "subLabel": "(ii)", "passage": "六國論", "score": 1, "sentence": "六國互喪，率賂秦耶？《六國論》", "word": "率", "skill": "副詞意思（率）"}, {"qnum": "1.(iii)", "subLabel": "(iii)", "passage": "念奴嬌·赤壁懷古", "score": 1, "sentence": "多情應笑我，早生華髮。《念奴嬌·赤壁懷古》", "word": "華", "skill": "古今異義/通假（華）"}]}, "subQuestions": null}, {"id": "q_44", "year": 2024, "passage": "登樓", "qnum": "2", "type": "判斷題", "typeGroups": ["判斷題"], "score": 2, "content": "以下兩字是否《登樓》一詩的韻腳？\n(i) 心：【是 / 否】\n(ii) 今：【是 / 否】", "skill": "格律與韻腳辨析", "examTable": {"stem": "以下兩字是否《登樓》一詩的韻腳？", "kind": "judge", "headers": ["字詞", "是", "否"], "rows": [["(i) 心", "○", "○"], ["(ii) 今", "○", "○"]]}, "vocabGroup": null, "subQuestions": null}, {"id": "q_45", "year": 2024, "passage": "師說", "qnum": "3", "type": "選擇題", "typeGroups": ["選擇題"], "score": 2, "content": "試根據以下《師說》的引文回答所附問題： 「聖人無常師，孔子師郯子、萇弘、師襄、老聃。郯子之徒，其賢不及孔子。孔子曰：『三人行，則必有我師。』是故弟子不必不如師，師不必賢於弟子；聞道有先後，術業有專攻，如是而已。」 這段文字運用了什麼手法說理？\nA. 對比\nB. 舉例\nC. 襯托\nD. 比喻 這段文字最主要的論點是什麼？\n(1) 求學須摭取眾說方能集思廣益。\n(2) 學習不應只限於以某一人為師。\n(3) 從師不必限於優勝過自己的人。\n(4) 孔子博學多識是因為不恥下問。\nA. (1)、(2)\nB. (1)、(4)\nC. (2)、(3)\nD. (3)、(4)", "skill": "3.(i) 論證手法分析；3.(ii) 段落核心論點解析", "examTable": null, "vocabGroup": null, "subQuestions": {"stem": "試根據以下《師說》的引文回答所附問題：", "quote": "「聖人無常師，孔子師郯子、萇弘、師襄、老聃。郯子之徒，其賢不及孔子。孔子曰：『三人行，則必有我師。』是故弟子不必不如師，師不必賢於弟子；聞道有先後，術業有專攻，如是而已。」", "items": [{"qnum": "3.(i)", "type": "選擇題", "score": 1, "content": "這段文字運用了什麼手法說理？\nA. 對比\nB. 舉例\nC. 襯托\nD. 比喻", "skill": "論證手法分析", "typeGroup": "選擇題"}, {"qnum": "3.(ii)", "type": "選擇題", "score": 1, "content": "這段文字最主要的論點是什麼？\n(1) 求學須摭取眾說方能集思廣益。\n(2) 學習不應只限於以某一人為師。\n(3) 從師不必限於優勝過自己的人。\n(4) 孔子博學多識是因為不恥下問。\nA. (1)、(2)\nB. (1)、(4)\nC. (2)、(3)\nD. (3)、(4)", "skill": "段落核心論點解析", "typeGroup": "選擇題"}]}}, {"id": "q_46", "year": 2024, "passage": "師說", "qnum": "4", "type": "問答題", "typeGroups": ["問答題"], "score": 2, "content": "《師說》一文，「小學」指「只會學習句讀等基本知識」，「大遺」又指什麼？\n大遺：________________", "skill": "概念理解（大遺）", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_47", "year": 2024, "passage": "師說", "qnum": "5", "type": "問答題", "typeGroups": ["問答題"], "score": 3, "content": "韓愈對「小學而大遺」的批評，對你個人的學習有什麼啟發？試舉一例說明。", "skill": "批判性思考與個人啟發", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_48", "year": 2024, "passage": "岳陽樓記", "qnum": "6", "type": "選擇題", "typeGroups": ["選擇題"], "score": 2, "content": "試根據以下《岳陽樓記》的引文回答所附問題： 「而或長煙一空，皓月千里，浮光躍金，靜影沉璧……」 「靜影沉璧」四字運用了什麼修辭手法？\nA. 比喻\nB. 誇飾\nC. 擬人\nD. 對比 「靜影沉璧」四字凸顯了洞庭湖什麼特點？\n(1) 遼闊無垠  (2) 深邃難測  (3) 清澈澄明  (4) 水靜無波\nA. (1)、(2)\nB. (1)、(4)\nC. (2)、(3)\nD. (3)、(4)", "skill": "6.(i) 修辭手法辨析；6.(ii) 景物描寫特點", "examTable": null, "vocabGroup": null, "subQuestions": {"stem": "試根據以下《岳陽樓記》的引文回答所附問題：", "quote": "「而或長煙一空，皓月千里，浮光躍金，靜影沉璧……」", "items": [{"qnum": "6.(i)", "type": "選擇題", "score": 1, "content": "「靜影沉璧」四字運用了什麼修辭手法？\nA. 比喻\nB. 誇飾\nC. 擬人\nD. 對比", "skill": "修辭手法辨析", "typeGroup": "選擇題"}, {"qnum": "6.(ii)", "type": "選擇題", "score": 1, "content": "「靜影沉璧」四字凸顯了洞庭湖什麼特點？\n(1) 遼闊無垠  (2) 深邃難測  (3) 清澈澄明  (4) 水靜無波\nA. (1)、(2)\nB. (1)、(4)\nC. (2)、(3)\nD. (3)、(4)", "skill": "景物描寫特點", "typeGroup": "選擇題"}]}}, {"id": "q_49", "year": 2024, "passage": "岳陽樓記", "qnum": "7", "type": "問答題", "typeGroups": ["問答題"], "score": 3, "content": "《岳陽樓記》一文，若把「銜遠山，吞長江，浩浩湯湯，橫無際涯」一句中的「銜」字改為「接」字，表達效果會否更為理想？試略加說明。", "skill": "煉字賞析與擬人法", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_50", "year": 2024, "passage": "岳陽樓記", "qnum": "8", "type": "問答題", "typeGroups": ["問答題"], "score": 4, "content": "試就《岳陽樓記》一文說明「古仁人」和「遷客騷人」有何分別。", "skill": "人物處世態度對比", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_51", "year": 2025, "passage": "魚我所欲也 / 廉頗藺相如列傳 / 出師表 / 始得西山宴遊記", "qnum": "1", "type": "字詞解釋", "typeGroups": ["字詞解釋"], "score": 4, "content": "今為所識窮乏者得我而為之，是亦不可以已乎？《魚我所欲也》 已 大王必欲急臣，臣頭今與壁俱碎於柱矣！《廉頗藺相如列傳》 急 先帝不以臣卑鄙，猥自枉屈，三顧臣於草廬之中……《出師表》 卑 然後知吾嚮之未始遊，遊於是乎始，故為之文以志。《始得西山宴遊記》 志", "skill": "1.(i) 詞義理解（已）；1.(ii) 詞類活用/詞義（急）；1.(iii) 古今異義（卑鄙之卑）；1.(iv) 詞義理解/通假（志）", "examTable": null, "vocabGroup": {"stem": "試解釋以下文句中的粗體字，並把答案寫在橫線上。", "items": [{"qnum": "1.(i)", "subLabel": "(i)", "passage": "魚我所欲也", "score": 1, "sentence": "今為所識窮乏者得我而為之，是亦不可以已乎？《魚我所欲也》", "word": "已", "skill": "詞義理解（已）"}, {"qnum": "1.(ii)", "subLabel": "(ii)", "passage": "廉頗藺相如列傳", "score": 1, "sentence": "大王必欲急臣，臣頭今與壁俱碎於柱矣！《廉頗藺相如列傳》", "word": "急", "skill": "詞類活用/詞義（急）"}, {"qnum": "1.(iii)", "subLabel": "(iii)", "passage": "出師表", "score": 1, "sentence": "先帝不以臣卑鄙，猥自枉屈，三顧臣於草廬之中……《出師表》", "word": "卑", "skill": "古今異義（卑鄙之卑）"}, {"qnum": "1.(iv)", "subLabel": "(iv)", "passage": "始得西山宴遊記", "score": 1, "sentence": "然後知吾嚮之未始遊，遊於是乎始，故為之文以志。《始得西山宴遊記》", "word": "志", "skill": "詞義理解/通假（志）"}]}, "subQuestions": null}, {"id": "q_52", "year": 2025, "passage": "六國論 / 岳陽樓記 / 逍遙遊 / 出師表", "qnum": "2", "type": "選擇題", "typeGroups": ["選擇題"], "score": 2, "content": "以下句子之中，哪兩句中的「以」字用法相同？\n(1) 不賂者以賂者喪。《六國論》\n(2) 不以物喜，不以己悲。《岳陽樓記》\n(3) 以盛水漿，其堅不能自舉也。《逍遙遊》\n(4) 誠宜開張聖聽，以光先帝遺德……《出師表》\nA. (1)、(2)\nB. (1)、(3)\nC. (2)、(4)\nD. (3)、(4)", "skill": "文言虛詞比較（以）", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_53", "year": 2025, "passage": "論仁論孝論君子", "qnum": "3", "type": "選擇題", "typeGroups": ["選擇題"], "score": 2, "content": "以下句子摘錄自《論仁、論孝、論君子》，哪兩句中的「之」字用法相同？\n(1) 父母之年，不可不知也。\n(2) 君子病無能焉，不病人之不己知也。\n(3) 君子成人之美，不成人之惡。小人反是。\n(4) 樊遲御，子告之曰：「孟孫問孝於我，我對曰，無違。」\nA. (1)、(2)\nB. (1)、(3)\nC. (2)、(4)\nD. (3)、(4)", "skill": "文言虛詞比較（之）", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_54", "year": 2025, "passage": "論仁論孝論君子", "qnum": "4", "type": "默寫/摘錄／問答題", "typeGroups": ["摘錄／默寫題", "問答題"], "score": 5, "content": "試就《論仁、論孝、論君子》一文，回答以下問題：  文中哪一則說君子律己以嚴，小人卻常苛責他人？試摘錄有關句子。\n子曰：「________________，________________。」 孔子說「仁者安仁，知者利仁」，何者更為可貴？試加以說明。", "skill": "4.(i) 經典語錄默寫；4.(ii) 儒家道德哲學闡釋", "examTable": null, "vocabGroup": null, "subQuestions": {"stem": "試就《論仁、論孝、論君子》一文，回答以下問題：", "quote": "", "items": [{"qnum": "4.(i)", "type": "默寫/摘錄", "score": 2, "content": "文中哪一則說君子律己以嚴，小人卻常苛責他人？試摘錄有關句子。", "skill": "經典語錄默寫", "gridFill": [{"t": "text", "v": "子曰：「"}, {"t": "blank", "n": 5}, {"t": "punct", "v": "，"}, {"t": "blank", "n": 5}, {"t": "punct", "v": "。」"}], "typeGroup": "摘錄／默寫題"}, {"qnum": "4.(ii)", "type": "問答題", "score": 3, "content": "孔子說「仁者安仁，知者利仁」，何者更為可貴？試加以說明。", "skill": "儒家道德哲學闡釋", "typeGroup": "問答題"}]}}, {"id": "q_55", "year": 2025, "passage": "山居秋暝 / 登樓", "qnum": "5", "type": "選擇題", "typeGroups": ["選擇題"], "score": 2, "content": "以下哪兩聯分別是《山居秋暝》及《登樓》的頸聯？\n(1) 明月松間照，清泉石上流。\n(2) 竹喧歸浣女，蓮動下漁舟。\n(3) 錦江春色來天地，玉壘浮雲變古今。\n(4) 北極朝廷終不改，西山寇盜莫相侵。\nA. (1)、(3)\nB. (1)、(4)\nC. (2)、(3)\nD. (2)、(4)", "skill": "近體詩格律與頸聯辨析", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_56", "year": 2025, "passage": "山居秋暝", "qnum": "6", "type": "問答題", "typeGroups": ["問答題"], "score": 3, "content": "《山居秋暝》一詩，除了描寫山中景色，還寄寓作者高潔的品格。試就「明月松間照」一句說明。", "skill": "詩歌景物與品格寄託", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_57", "year": 2025, "passage": "山居秋暝", "qnum": "7", "type": "選擇題", "typeGroups": ["選擇題"], "score": 2, "content": "《山居秋暝》一詩，作者在尾聯以什麼手法抒述心志？\nA. 借喻\nB. 暗喻\nC. 用典\nD. 象徵", "skill": "抒情手法與典故分析", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_58", "year": 2025, "passage": "六國論", "qnum": "8", "type": "問答題", "typeGroups": ["問答題"], "score": 4, "content": "《六國論》一文，作者藉六國破滅一事游說君主不要重蹈覆轍，有關的分析情理兼備。試就情與理各舉一例說明。", "skill": "政論說理與情理結合", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_59", "year": 2026, "passage": "勸學 / 登樓 / 廉頗藺相如列傳", "qnum": "1", "type": "字詞解釋", "typeGroups": ["字詞解釋"], "score": 3, "content": "順風而呼，聲非加疾也，而聞者彰。《勸學》 疾 日暮聊為梁甫吟。《登樓》 聊 卒相與歡，為刎頸之交。《廉頗藺相如列傳》 卒", "skill": "1.(i) 詞義理解（疾）；1.(ii) 詞義理解（聊）；1.(iii) 詞義理解（卒）", "examTable": null, "vocabGroup": {"stem": "試解釋以下文句中的粗體字，並把答案寫在橫線上。", "items": [{"qnum": "1.(i)", "subLabel": "(i)", "passage": "勸學", "score": 1, "sentence": "順風而呼，聲非加疾也，而聞者彰。《勸學》", "word": "疾", "skill": "詞義理解（疾）"}, {"qnum": "1.(ii)", "subLabel": "(ii)", "passage": "登樓", "score": 1, "sentence": "日暮聊為梁甫吟。《登樓》", "word": "聊", "skill": "詞義理解（聊）"}, {"qnum": "1.(iii)", "subLabel": "(iii)", "passage": "廉頗藺相如列傳", "score": 1, "sentence": "卒相與歡，為刎頸之交。《廉頗藺相如列傳》", "word": "卒", "skill": "詞義理解（卒）"}]}, "subQuestions": null}, {"id": "q_60", "year": 2026, "passage": "師說 / 廉頗藺相如列傳 / 出師表", "qnum": "2", "type": "選擇題", "typeGroups": ["選擇題"], "score": 2, "content": "以下句子之中，哪一句中「所以」一詞的語意與其他三句不同？\nA. 師者，所以傳道、受業、解惑也。《師說》\nB. 臣所以去親戚而事君者，徒慕君之高義也。《廉頗藺相如列傳》\nC. 彊秦之所以不敢加兵於趙者，徒以吾兩人在也。《廉頗藺相如列傳》\nD. 親賢臣，遠小人，此先漢所以興隆也。《出師表》", "skill": "虛詞辨析（「所以」）", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_61", "year": 2026, "passage": "逍遙遊 / 岳陽樓記 / 六國論", "qnum": "3", "type": "選擇題", "typeGroups": ["選擇題"], "score": 2, "content": "以下哪兩句中「或」字的用法相同？\n(1) 能不龜手一也；或以封，或不免於洴澼絖，則所用之異也。《逍遙遊》\n(2) 而或長煙一空，皓月千里。《岳陽樓記》\n(3) 或曰：「六國互喪，率賂秦耶？」《六國論》\n(4) 則勝負之數，存亡之理，當與秦相較，或未易量。《六國論》\nA. (1)、(3)\nB. (1)、(4)\nC. (2)、(3)\nD. (2)、(4)", "skill": "虛詞辨析（「或」）", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_62", "year": 2026, "passage": "論仁論孝論君子", "qnum": "4", "type": "摘錄題", "typeGroups": ["摘錄／默寫題"], "score": 2, "content": "《論仁、論孝、論君子》一文，哪一則說仁者重仁德而輕生死？試摘錄有關句子。", "skill": "篇章內容理解與摘錄", "examTable": null, "vocabGroup": null, "subQuestions": null, "gridFill": [{"t": "text", "v": "子曰：「志士仁人，"}, {"t": "blank", "n": 6}, {"t": "punct", "v": "，"}, {"t": "blank", "n": 6}, {"t": "punct", "v": "。」"}]}, {"id": "q_63", "year": 2026, "passage": "論仁論孝論君子", "qnum": "5", "type": "翻譯題", "typeGroups": ["語體文翻譯"], "score": 2, "content": "試根據文意，把以下文句中的粗體字譯為白話文。\n顏淵曰：「回雖不敏，請事斯語矣。」《論仁、論孝、論君子》\n「請事斯語矣」：________________", "skill": "文言句子翻譯（請事斯語矣）", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_64", "year": 2026, "passage": "念奴嬌·赤壁懷古", "qnum": "6", "type": "問答題", "typeGroups": ["問答題"], "score": 4, "content": "《念奴嬌·赤壁懷古》一詞，作者如何藉周瑜的事跡寄託感悟？試綜合說明。", "skill": "詞作內容與抒情寄託", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_65", "year": 2026, "passage": "出師表", "qnum": "7", "type": "問答題", "typeGroups": ["問答題"], "score": 3, "content": "綜合《出師表》一文，試以自己的文句指出蜀漢具備哪些有利北伐的條件和時機。", "skill": "篇章內容綜合（北伐條件）", "examTable": null, "vocabGroup": null, "subQuestions": null}, {"id": "q_66", "year": 2026, "passage": "出師表", "qnum": "8", "type": "問答題", "typeGroups": ["問答題"], "score": 6, "content": "諸葛亮在《出師表》文末說：「今當遠離，臨表涕零，不知所言！」他為什麼如此感慨？試加以說明。", "skill": "作者情感與主旨理解", "examTable": null, "vocabGroup": null, "subQuestions": null}], "matrix": [{"passage": "廉頗藺相如列傳", "years": {"2018": "字詞(倨)", "2019": "字詞(衣)", "2020": "語譯(被動句式與語體文翻譯)", "2021": "-", "2022": "選擇(虛詞用法辨析（者）)\n選擇(文言倒裝句式辨析)", "2023": "選擇(被動句式辨析)\n問答(人物形象分析)\n問答(剪裁與敘事手法)", "2024": "-", "2025": "字詞(急)", "2026": "字詞(卒)\n選擇(虛詞辨析（「所以」）)"}}, {"passage": "山居秋暝", "years": {"2018": "-", "2019": "選擇(詩歌體裁分類)\n摘錄(修辭手法與名句摘錄)", "2020": "-", "2021": "-", "2022": "-", "2023": "-", "2024": "-", "2025": "選擇(近體詩格律與頸聯辨析)\n問答(詩歌景物與品格寄託)\n選擇(抒情手法與典故分析)", "2026": "-"}}, {"passage": "月下獨酌", "years": {"2018": "-", "2019": "-", "2020": "-", "2021": "-", "2022": "-", "2023": "選擇(詩歌體裁分類)\n問答(詩歌情感深層剖析)", "2024": "-", "2025": "-", "2026": "-"}}, {"passage": "登樓", "years": {"2018": "-", "2019": "-", "2020": "摘錄(詩句默寫與景物描寫)\n填表(典故運用與情懷表達)", "2021": "-", "2022": "-", "2023": "-", "2024": "判斷(格律與韻腳辨析)", "2025": "選擇(近體詩格律與頸聯辨析)", "2026": "字詞(聊)"}}, {"passage": "岳陽樓記", "years": {"2018": "-", "2019": "語譯(文言句式與翻譯)", "2020": "字詞(屬)\n選擇(文本內容比較與理解)\n問答(現實批判與個人啟發)", "2021": "-", "2022": "選擇(文言倒裝句式辨析)", "2023": "-", "2024": "選擇(修辭手法辨析)\n選擇(景物描寫特點)\n問答(煉字賞析與擬人法)\n問答(人物處世態度對比)", "2025": "選擇(文言虛詞比較（以）)", "2026": "選擇(虛詞辨析（「或」）)"}}, {"passage": "出師表", "years": {"2018": "字詞(否)\n問答(文章內容理解與歸納)\n選擇(人物分析與文意理解)\n問答(文體特色與抒情手法)", "2019": "字詞(躬)", "2020": "字詞(悉)", "2021": "-", "2022": "-", "2023": "-", "2024": "-", "2025": "字詞(卑)\n選擇(文言虛詞比較（以）)", "2026": "選擇(虛詞辨析（「所以」）)\n問答(篇章內容綜合（北伐條件）)\n問答(作者情感與主旨理解)"}}, {"passage": "論仁論孝論君子", "years": {"2018": "-", "2019": "選擇(儒家思想概念辨析)\n問答(思想邏輯分析)\n問答(文化理解與文意申述)", "2020": "選擇(文本內容比較與理解)\n填空(儒家君子特質)\n問答(現實批判與個人啟發)", "2021": "摘錄(文言語錄默寫)", "2022": "字詞(約)\n選擇(文言倒裝句式辨析)", "2023": "字詞(惡)\n填空(經文默寫與填空)", "2024": "-", "2025": "選擇(文言虛詞比較（之）)\n摘錄(經典語錄默寫)\n問答(儒家道德哲學闡釋)", "2026": "摘錄(篇章內容理解與摘錄)\n語譯(文言句子翻譯（請事斯語矣）)"}}, {"passage": "六國論", "years": {"2018": "字詞(固)", "2019": "-", "2020": "選擇(論證手法分析)\n問答(寓意與說理分析)", "2021": "-", "2022": "-", "2023": "-", "2024": "字詞(率)", "2025": "選擇(文言虛詞比較（以）)\n問答(政論說理與情理結合)", "2026": "選擇(虛詞辨析（「或」）)"}}, {"passage": "勸學", "years": {"2018": "填表(比喻論證與說理)\n問答(理解篇章主旨)\n選擇(修辭與說理手法)", "2019": "字詞(須臾)", "2020": "-", "2021": "-", "2022": "-", "2023": "選擇(字詞多義理解（中）)", "2024": "-", "2025": "-", "2026": "字詞(疾)"}}, {"passage": "師說", "years": {"2018": "字詞(孰)", "2019": "-", "2020": "字詞(庸)", "2021": "-", "2022": "-", "2023": "-", "2024": "選擇(論證手法分析)\n選擇(段落核心論點解析)\n問答(概念理解（大遺）)\n問答(批判性思考與個人啟發)", "2025": "-", "2026": "選擇(虛詞辨析（「所以」）)"}}, {"passage": "魚我所欲也", "years": {"2018": "-", "2019": "-", "2020": "-", "2021": "字詞(鄉)", "2022": "問答(正反論證邏輯分析)\n問答(性善論概念理解)\n問答(儒家哲學現實應用)", "2023": "-", "2024": "-", "2025": "字詞(已)", "2026": "-"}}, {"passage": "念奴嬌·赤壁懷古", "years": {"2018": "-", "2019": "-", "2020": "-", "2021": "問答(意象分析與情感表達)\n問答(意象分析與人生感悟)", "2022": "-", "2023": "-", "2024": "字詞(華)", "2025": "-", "2026": "問答(詞作內容與抒情寄託)"}}, {"passage": "聲聲慢·秋情", "years": {"2018": "-", "2019": "-", "2020": "-", "2021": "-", "2022": "摘錄(疊字詞句摘錄)\n選擇(聲律與抒情特色)\n問答(借物抒情與意象解析)", "2023": "-", "2024": "-", "2025": "-", "2026": "-"}}, {"passage": "青玉案·元夕", "years": {"2018": "摘錄(詞句摘錄)\n問答(情感寄托與抒情手法)", "2019": "-", "2020": "-", "2021": "-", "2022": "-", "2023": "-", "2024": "-", "2025": "-", "2026": "-"}}, {"passage": "始得西山宴遊記", "years": {"2018": "-", "2019": "選擇(散文語言與風格特色)\n問答(景物描寫與情景交融)", "2020": "-", "2021": "-", "2022": "-", "2023": "字詞(嚮)", "2024": "字詞(是)", "2025": "字詞(志)", "2026": "-"}}, {"passage": "逍遙遊", "years": {"2018": "字詞(患)", "2019": "-", "2020": "-", "2021": "字詞(樹)\n選擇(寓言說理分析)\n判斷(寓言人物分析)\n選擇(道家思想寓意分析)\n問答(象徵手法與人生哲理)", "2022": "字詞(去)", "2023": "-", "2024": "-", "2025": "選擇(文言虛詞比較（以）)", "2026": "選擇(虛詞辨析（「或」）)"}}], "years": [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026], "passages": ["廉頗藺相如列傳", "山居秋暝", "月下獨酌", "登樓", "岳陽樓記", "出師表", "論仁論孝論君子", "六國論", "勸學", "師說", "魚我所欲也", "念奴嬌·赤壁懷古", "聲聲慢·秋情", "青玉案·元夕", "始得西山宴遊記", "逍遙遊"], "typeGroups": ["判斷題", "問答題", "填空題", "填表題", "字詞解釋", "摘錄／默寫題", "語體文翻譯", "選擇題"]};
+    const STORAGE_KEY = "zh_prescribed_passages_fav_2018_2026_v3";
+
+    let state = {
+      tab: "browse",
+      mode: "view",
+      passage: "",
+      year: "",
+      typeGroup: "",
+      keyword: "",
+      favorites: loadFavorites()
+    };
+
+    function loadFavorites() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        return raw ? JSON.parse(raw) : [];
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function saveFavorites() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state.favorites));
+      } catch (e) {}
+      updateFavBadge();
+    }
+
+    function updateFavBadge() {
+      document.getElementById("favCountBadge").textContent = state.favorites.length;
+    }
+
+    function toggleFavorite(qId) {
+      const idx = state.favorites.indexOf(qId);
+      if (idx === -1) {
+        state.favorites.push(qId);
+      } else {
+        state.favorites.splice(idx, 1);
+      }
+      saveFavorites();
+      renderQuestions();
+      renderFavorites();
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function highlightTargetWord(sentence, word) {
+      const safeSentence = escapeHtml(sentence);
+      if (!word) return safeSentence;
+      const safeWord = escapeHtml(word);
+      const titleIdx = safeSentence.indexOf("《");
+      if (titleIdx > -1) {
+        const mainPart = safeSentence.slice(0, titleIdx);
+        const titlePart = safeSentence.slice(titleIdx);
+        return mainPart.replace(safeWord, `<span class="vocab-bold-char">${safeWord}</span>`) + titlePart;
+      }
+      return safeSentence.replace(safeWord, `<span class="vocab-bold-char">${safeWord}</span>`);
+    }
+
+    function renderSkillWidget(boxId, skillText) {
+      if (state.mode === "view") {
+        return `<div class="q-skill-box"><span class="q-skill-label">考核能力／知識點：</span>${escapeHtml(skillText)}</div>`;
+      }
+      return `<div>
+        <button type="button" class="reveal-btn" data-reveal-target="${boxId}">顯示考核重點</button>
+        <div class="q-skill-box" id="${boxId}" style="display:none; margin-top:8px;">
+          <span class="q-skill-label">考核能力／知識點：</span>${escapeHtml(skillText)}
+        </div>
+      </div>`;
+    }
+
+    function renderGridFill(tokens) {
+      if (!tokens || !tokens.length) return "";
+      let html = `<div class="grid-fill-wrap" aria-label="填充格數與標點">`;
+      tokens.forEach(tok => {
+        if (tok.t === "blank") {
+          for (let i = 0; i < tok.n; i++) {
+            html += `<span class="grid-box" aria-hidden="true"></span>`;
+          }
+        } else if (tok.t === "punct") {
+          html += `<span class="grid-punct">${escapeHtml(tok.v)}</span>`;
+        } else {
+          html += `<span class="grid-text">${escapeHtml(tok.v)}</span>`;
+        }
+      });
+      html += `</div>`;
+      return html;
+    }
+
+    function renderQuestionBody(q, applyTypeFilter = false) {
+      // 1. Merged Q1 Vocab questions
+      if (q.vocabGroup) {
+        const vg = q.vocabGroup;
+        const wordChips = vg.items
+          .map(it => `<span class="vocab-summary-chip">${escapeHtml(it.subLabel)} ${escapeHtml(it.word)}</span>`)
+          .join("");
+        let html = `<p class="exam-stem">第 ${escapeHtml(q.qnum)} 題・${escapeHtml(vg.stem)}</p>`;
+        html += `<div class="vocab-summary-bar"><strong>本題須解釋字詞：</strong>${wordChips}</div>`;
+        html += `<div class="subq-list">`;
+        vg.items.forEach((item, idx) => {
+          const highlighted = highlightTargetWord(item.sentence, item.word);
+          const skillId = `skill_${q.id}_v_${idx}`;
+          const isPassageMatch = state.passage && item.passage.includes(state.passage);
+          html += `
+            <div class="subq-item ${isPassageMatch ? "match-highlight" : ""}">
+              <div class="subq-header">
+                <span class="subq-num-badge">題號 ${escapeHtml(item.qnum)}</span>
+                <span class="subq-meta">《${escapeHtml(item.passage)}》</span>
+                <span class="subq-score">${item.score} 分</span>
+                ${isPassageMatch ? `<span class="subq-match-badge">目前篩選篇章</span>` : ""}
+              </div>
+              <div class="vocab-sentence">${highlighted}</div>
+              <div class="vocab-answer-line">
+                <span>要解釋的字詞：</span>
+                <span class="vocab-target-pill">${escapeHtml(item.word)}</span>
+                <span class="vocab-blank-line">：＿＿＿＿＿＿＿＿＿＿</span>
+              </div>
+              ${renderSkillWidget(skillId, item.skill)}
+            </div>
+          `;
+        });
+        html += `</div>`;
+        return html;
+      }
+
+      // 2. Merged multi-part questions (e.g. 3.(i)/(ii)/(iii), 6.(i)/(ii), etc.)
+      if (q.subQuestions) {
+        const sq = q.subQuestions;
+        const visibleItems = (applyTypeFilter && state.typeGroup)
+          ? sq.items.filter(sub => sub.typeGroup === state.typeGroup)
+          : sq.items;
+        const hiddenCount = sq.items.length - visibleItems.length;
+
+        let html = "";
+        if (sq.stem) {
+          html += `<p class="exam-stem">第 ${escapeHtml(q.qnum)} 題・${escapeHtml(sq.stem)}</p>`;
+        }
+        if (sq.quote) {
+          html += `<div class="shared-quote">${escapeHtml(sq.quote)}</div>`;
+        }
+        if (hiddenCount > 0) {
+          html += `<div class="subq-filter-note">已按「${escapeHtml(state.typeGroup)}」篩選，僅顯示符合此題型的分題（其餘 ${hiddenCount} 條不同題型分題已隱藏）。</div>`;
+        }
+        html += `<div class="subq-list">`;
+        visibleItems.forEach((sub, idx) => {
+          const skillId = `skill_${q.id}_s_${idx}`;
+          html += `
+            <div class="subq-item">
+              <div class="subq-header">
+                <span class="subq-num-badge">題號 ${escapeHtml(sub.qnum)}</span>
+                <span class="subq-meta">${escapeHtml(sub.type)}</span>
+                <span class="subq-score">${sub.score} 分</span>
+              </div>
+              <div class="subq-body">${escapeHtml(sub.content)}</div>
+              ${sub.gridFill ? renderGridFill(sub.gridFill) : ""}
+              ${renderSkillWidget(skillId, sub.skill)}
+            </div>
+          `;
+        });
+        html += `</div>`;
+        return html;
+      }
+
+      // 3. Exam-paper table questions
+      if (q.examTable) {
+        const t = q.examTable;
+        const cls = t.kind === "judge" ? "exam-table exam-judge" : "exam-table exam-fill";
+        let html = `<p class="exam-stem">第 ${escapeHtml(q.qnum)} 題・${escapeHtml(t.stem)}</p>`;
+        html += `<div class="exam-table-wrap"><table class="${cls}">`;
+        html += `<thead><tr>`;
+        t.headers.forEach(h => {
+          html += `<th>${escapeHtml(h)}</th>`;
+        });
+        html += `</tr></thead><tbody>`;
+        t.rows.forEach(row => {
+          html += `<tr>`;
+          row.forEach(cell => {
+            if (t.kind === "judge" && cell === "○") {
+              html += `<td><span class="exam-bubble" aria-label="塗滿圓圈作答"></span></td>`;
+            } else if (t.kind === "fill" && cell.includes("＿")) {
+              html += `<td class="blank-cell">${escapeHtml(cell)}</td>`;
+            } else {
+              html += `<td>${escapeHtml(cell)}</td>`;
+            }
+          });
+          html += `</tr>`;
+        });
+        html += `</tbody></table></div>`;
+        html += renderSkillWidget(`skill_${q.id}`, q.skill);
+        return html;
+      }
+
+      // 4. Single standalone questions
+      return `<div class="q-content">${escapeHtml(q.content)}</div>` +
+        (q.gridFill ? renderGridFill(q.gridFill) : "") +
+        renderSkillWidget(`skill_${q.id}`, q.skill);
+    }
+
+    function initControls() {
+      const passageSel = document.getElementById("filterPassage");
+      APP_DATA.passages.forEach(p => {
+        const opt = document.createElement("option");
+        opt.value = p;
+        opt.textContent = "《" + p + "》";
+        passageSel.appendChild(opt);
+      });
+
+      const yearSel = document.getElementById("filterYear");
+      const legendBar = document.getElementById("yearLegendBar");
+
+      const allChip = document.createElement("button");
+      allChip.type = "button";
+      allChip.className = "year-chip active";
+      allChip.dataset.yearChip = "";
+      allChip.textContent = "全部年份";
+      allChip.addEventListener("click", () => {
+        state.year = "";
+        yearSel.value = "";
+        updateYearLegendActive();
+        renderQuestions();
+      });
+      legendBar.appendChild(allChip);
+
+      APP_DATA.years.forEach(y => {
+        const chip = document.createElement("button");
+        chip.type = "button";
+        chip.className = `year-chip year-${y}`;
+        chip.dataset.yearChip = String(y);
+        chip.innerHTML = `<span class="year-chip-dot"></span>${y} 年`;
+        chip.addEventListener("click", () => {
+          state.year = (state.year === String(y)) ? "" : String(y);
+          yearSel.value = state.year;
+          updateYearLegendActive();
+          renderQuestions();
+        });
+        legendBar.appendChild(chip);
+      });
+
+      [...APP_DATA.years].reverse().forEach(y => {
+        const opt = document.createElement("option");
+        opt.value = String(y);
+        opt.textContent = y + " 年";
+        yearSel.appendChild(opt);
+      });
+
+      const typeSel = document.getElementById("filterType");
+      APP_DATA.typeGroups.forEach(t => {
+        const opt = document.createElement("option");
+        opt.value = t;
+        opt.textContent = t;
+        typeSel.appendChild(opt);
+      });
+
+      passageSel.addEventListener("change", e => {
+        state.passage = e.target.value;
+        renderQuestions();
+      });
+
+      yearSel.addEventListener("change", e => {
+        state.year = e.target.value;
+        updateYearLegendActive();
+        renderQuestions();
+      });
+
+      typeSel.addEventListener("change", e => {
+        state.typeGroup = e.target.value;
+        renderQuestions();
+      });
+
+      document.getElementById("filterKeyword").addEventListener("input", e => {
+        state.keyword = e.target.value.trim();
+        renderQuestions();
+      });
+
+      document.getElementById("resetFiltersBtn").addEventListener("click", () => {
+        state.passage = "";
+        state.year = "";
+        state.typeGroup = "";
+        state.keyword = "";
+        passageSel.value = "";
+        yearSel.value = "";
+        typeSel.value = "";
+        document.getElementById("filterKeyword").value = "";
+        updateYearLegendActive();
+        renderQuestions();
+      });
+
+      document.getElementById("modeViewBtn").addEventListener("click", () => {
+        state.mode = "view";
+        document.getElementById("modeViewBtn").classList.add("active");
+        document.getElementById("modeQuizBtn").classList.remove("active");
+        renderQuestions();
+        renderFavorites();
+      });
+
+      document.getElementById("modeQuizBtn").addEventListener("click", () => {
+        state.mode = "quiz";
+        document.getElementById("modeQuizBtn").classList.add("active");
+        document.getElementById("modeViewBtn").classList.remove("active");
+        renderQuestions();
+        renderFavorites();
+      });
+
+      document.querySelectorAll(".tab-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          switchTab(btn.dataset.tab);
+        });
+      });
+
+      document.getElementById("clearFavBtn").addEventListener("click", () => {
+        if (state.favorites.length === 0) return;
+        if (confirm("確定要清空全部已收藏的試題嗎？")) {
+          state.favorites = [];
+          saveFavorites();
+          renderQuestions();
+          renderFavorites();
+        }
+      });
+
+      const topBtn = document.getElementById("topBtn");
+      window.addEventListener("scroll", () => {
+        topBtn.style.display = window.scrollY > 360 ? "block" : "none";
+      });
+      topBtn.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    }
+
+    function updateYearLegendActive() {
+      document.querySelectorAll("[data-year-chip]").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.yearChip === state.year);
+      });
+    }
+
+    function switchTab(tabName) {
+      state.tab = tabName;
+      document.querySelectorAll(".tab-btn").forEach(b => {
+        b.classList.toggle("active", b.dataset.tab === tabName);
+      });
+      document.querySelectorAll(".panel").forEach(p => {
+        p.classList.toggle("active", p.id === "panel-" + tabName);
+      });
+      if (tabName === "favorites") {
+        renderFavorites();
+      }
+    }
+
+    function buildQuestionCard(q, applyTypeFilter = false) {
+      const isFav = state.favorites.includes(q.id);
+      const card = document.createElement("article");
+      card.className = `q-card year-${q.year}`;
+
+      let displayType = q.type;
+      let displayScore = q.score;
+      if (applyTypeFilter && state.typeGroup && q.subQuestions && q.subQuestions.items) {
+        const matched = q.subQuestions.items.filter(sub => sub.typeGroup === state.typeGroup);
+        if (matched.length > 0 && matched.length < q.subQuestions.items.length) {
+          displayType = state.typeGroup;
+          displayScore = matched.reduce((acc, s) => acc + (Number(s.score) || 0), 0);
+        }
+      }
+
+      card.innerHTML = `
+        <div class="q-header">
+          <div class="q-tags">
+            <span class="tag tag-qnum">第 ${escapeHtml(q.qnum)} 題</span>
+            <span class="tag tag-year">${q.year} 年</span>
+            <span class="tag tag-passage">《${escapeHtml(q.passage)}》</span>
+            <span class="tag tag-type">${escapeHtml(displayType)}</span>
+            <span class="tag tag-score">共 ${escapeHtml(displayScore)} 分</span>
+          </div>
+          <button type="button" class="fav-btn ${isFav ? "saved" : ""}" data-fav="${q.id}">
+            ${isFav ? "★ 已收藏" : "☆ 收藏試題"}
+          </button>
+        </div>
+        ${renderQuestionBody(q, applyTypeFilter)}
+      `;
+
+      card.querySelector("[data-fav]").addEventListener("click", () => toggleFavorite(q.id));
+
+      card.querySelectorAll("[data-reveal-target]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const targetId = btn.getAttribute("data-reveal-target");
+          const box = card.querySelector("#" + targetId);
+          if (!box) return;
+          const isHidden = box.style.display === "none";
+          box.style.display = isHidden ? "block" : "none";
+          btn.textContent = isHidden ? "隱藏考核重點" : "顯示考核重點";
+        });
+      });
+
+      return card;
+    }
+
+    function extractSearchableText(q) {
+      const parts = [q.passage, q.content, q.skill, q.type, String(q.year), "第" + q.qnum + "題"];
+      if (q.gridFill) {
+        q.gridFill.forEach(tok => {
+          if (tok.v) parts.push(tok.v);
+        });
+      }
+      if (q.examTable) {
+        if (q.examTable.stem) parts.push(q.examTable.stem);
+        if (q.examTable.headers) parts.push(q.examTable.headers.join(" "));
+        if (q.examTable.rows) {
+          q.examTable.rows.forEach(r => parts.push(r.join(" ")));
+        }
+      }
+      if (q.vocabGroup && q.vocabGroup.items) {
+        q.vocabGroup.items.forEach(it => {
+          parts.push(it.qnum, it.passage, it.sentence, it.word, it.skill);
+        });
+      }
+      if (q.subQuestions) {
+        if (q.subQuestions.stem) parts.push(q.subQuestions.stem);
+        if (q.subQuestions.quote) parts.push(q.subQuestions.quote);
+        if (q.subQuestions.items) {
+          q.subQuestions.items.forEach(sub => {
+            parts.push(sub.qnum, sub.type, sub.content, sub.skill);
+            if (sub.gridFill) {
+              sub.gridFill.forEach(tok => {
+                if (tok.v) parts.push(tok.v);
+              });
+            }
+          });
+        }
+      }
+      return parts.join(" ").toLowerCase();
+    }
+
+    function calcRelevantScore(q, selectedPassage, selectedTypeGroup) {
+      if (q.vocabGroup && q.vocabGroup.items) {
+        if (!selectedPassage) return Number(q.score) || 0;
+        return q.vocabGroup.items
+          .filter(it => it.passage && it.passage.includes(selectedPassage))
+          .reduce((acc, it) => acc + (Number(it.score) || 0), 0);
+      }
+      if (q.subQuestions && q.subQuestions.items) {
+        let items = q.subQuestions.items;
+        if (selectedTypeGroup) {
+          items = items.filter(sub => sub.typeGroup === selectedTypeGroup);
+        }
+        if (selectedPassage) {
+          items = items.filter(sub => (sub.passage || q.passage).includes(selectedPassage));
+        }
+        return items.reduce((acc, sub) => acc + (Number(sub.score) || 0), 0);
+      }
+      return Number(q.score) || 0;
+    }
+
+    function renderQuestions() {
+      const container = document.getElementById("questionList");
+      container.innerHTML = "";
+
+      const filtered = APP_DATA.questions.filter(q => {
+        if (state.passage && !q.passage.includes(state.passage)) return false;
+        if (state.year && String(q.year) !== state.year) return false;
+        if (state.typeGroup && !q.typeGroups.includes(state.typeGroup)) return false;
+        if (state.keyword) {
+          const kw = state.keyword.toLowerCase();
+          if (!extractSearchableText(q).includes(kw)) return false;
+        }
+        return true;
+      });
+
+      const totalScore = filtered.reduce((acc, q) => acc + calcRelevantScore(q, state.passage, state.typeGroup), 0);
+      const scoreLabel = (state.passage || state.typeGroup) ? "符合條件總分" : "總分";
+      document.getElementById("statsText").textContent = `符合條件：${filtered.length} 大題｜${scoreLabel}：${totalScore} 分`;
+
+      if (filtered.length === 0) {
+        container.innerHTML = `<div class="card empty-state">暫無符合篩選條件的試題，請嘗試調整篩選條件或重設。</div>`;
+        return;
+      }
+
+      const frag = document.createDocumentFragment();
+      filtered.forEach(q => frag.appendChild(buildQuestionCard(q, true)));
+      container.appendChild(frag);
+    }
+
+    function renderFavorites() {
+      const container = document.getElementById("favList");
+      container.innerHTML = "";
+      const favItems = APP_DATA.questions.filter(q => state.favorites.includes(q.id));
+      document.getElementById("favStatsText").textContent = `已收藏 ${favItems.length} 大題（資料自動保存於本機裝置）`;
+
+      if (favItems.length === 0) {
+        container.innerHTML = `<div class="card empty-state">尚未收藏任何試題。你可以在「歷年試題查閱」中點擊試題右上角的「收藏試題」，建立個人重點溫習清單。</div>`;
+        return;
+      }
+
+      const frag = document.createDocumentFragment();
+      favItems.forEach(q => frag.appendChild(buildQuestionCard(q)));
+      container.appendChild(frag);
+    }
+
+    function renderMatrix() {
+      const table = document.getElementById("matrixTable");
+      let thead = `<thead><tr><th class="sticky-col">指定篇章</th>`;
+      APP_DATA.years.forEach(y => {
+        thead += `<th class="year-${y}">${y} 年</th>`;
+      });
+      thead += `</tr></thead>`;
+
+      let tbody = `<tbody>`;
+      APP_DATA.matrix.forEach(row => {
+        tbody += `<tr><td class="sticky-col">《${escapeHtml(row.passage)}》</td>`;
+        APP_DATA.years.forEach(y => {
+          const val = row.years[String(y)] || "-";
+          if (val === "-" || val === "") {
+            tbody += `<td class="matrix-cell-empty">—</td>`;
+          } else {
+            tbody += `<td class="matrix-cell-active year-${y}" data-m-passage="${escapeHtml(row.passage)}" data-m-year="${y}" title="點擊查閱該年試題">${escapeHtml(val)}</td>`;
+          }
+        });
+        tbody += `</tr>`;
+      });
+      tbody += `</tbody>`;
+
+      table.innerHTML = thead + tbody;
+
+      table.querySelectorAll(".matrix-cell-active").forEach(cell => {
+        cell.addEventListener("click", () => {
+          const p = cell.getAttribute("data-m-passage");
+          const y = cell.getAttribute("data-m-year");
+          state.passage = p;
+          state.year = y;
+          state.typeGroup = "";
+          state.keyword = "";
+          document.getElementById("filterPassage").value = p;
+          document.getElementById("filterYear").value = y;
+          document.getElementById("filterType").value = "";
+          document.getElementById("filterKeyword").value = "";
+          updateYearLegendActive();
+          renderQuestions();
+          switchTab("browse");
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      });
+    }
+
+    initControls();
+    updateFavBadge();
+    renderMatrix();
+    renderQuestions();
+    renderFavorites();
+  </script>
+</body>
+</html>
